@@ -58,6 +58,6 @@ python3 ${scripts_dir}/merge_inventory.py collect ${arch} ${host_os} ${spider_js
 rm -f ${spider_json}
 
 echo Generating Software Inventory pages
-python3 ${scripts_dir}/merge_inventory.py build
+python3 ${scripts_dir}/merge_inventory.py
 
 echo "Commit scripts/inventory/${arch}-${host_os}.json and docs/sw_inventory/"
