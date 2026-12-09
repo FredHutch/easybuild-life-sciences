@@ -1,0 +1,36 @@
+name = 'Java'
+_java_version = '27'
+_patch_version = '1.1'
+_build_version = '4'
+version = f'{_java_version}.0.{_patch_version}'
+
+homepage = 'https://openjdk.org'
+description = """Java Platform, Standard Edition (Java SE) lets you develop and deploy
+Java applications on desktops and servers."""
+
+toolchain = SYSTEM
+
+_tarball_tmpl = f'OpenJDK{_java_version}U-jdk_{{}}_linux_hotspot_{version}_{_build_version}.tar.gz'
+
+# Using the Adoptium Eclipse Temurin builds, recommended by https://whichjdk.com/#distributions
+source_urls = [f'https://github.com/adoptium/temurin{_java_version}-binaries/releases/download/'
+               f'jdk-{version}+{_build_version}/']
+# CVE-2026-114938 Patched version OpenJDK27U-jdk_x64_linux_hotspot_27.0.1.0.2_1.tar.gz
+
+
+sources = [_tarball_tmpl.format('%(jdkarch)s')]
+
+checksums = [
+    {
+        _tarball_tmpl.format('x64'):
+            '005e57ee860978acfeeff1be2b30f770664fe2b941e9b803c61c76992086d107',
+        _tarball_tmpl.format('aarch64'):
+            '5ddacf925244a00b60cac828b61ff2f67a68cd32b8dfe5cee1405e333b4589e5',
+        _tarball_tmpl.format('ppc64le'):
+            'c0fd2832050eb3320334c8ee0d620ead55651059fd29d41a185d92a459e43fc2',
+        _tarball_tmpl.format('riscv64'):
+            'e788df9ad7db79a2356539a170d09340d0fc354412ce23881eef6c6339928ce2',
+    }
+]
+
+moduleclass = 'lang'
