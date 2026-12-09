@@ -6,7 +6,7 @@ Two steps:
 
   collect  run on each host: reduce `spider -o spider-json` output to a small
            JSON file named <arch>-<os>.json in scripts/inventory/
-  build    run anywhere: read every scripts/inventory/*.json and write
+  build    (the default) run anywhere: read every scripts/inventory/*.json and write
              docs/sw_inventory/index.html            (all packages, cards)
              docs/sw_inventory/software/<pkg>.html   (one page per package)
 
@@ -19,7 +19,7 @@ otherwise from the inventory file name:
 
 Usage:
   spider -o spider-json $MODULEPATH | merge_inventory.py collect zen4 ubuntu_24.04
-  merge_inventory.py build
+  merge_inventory.py            # same as: merge_inventory.py build
 """
 
 import argparse
@@ -371,7 +371,7 @@ def cmd_build(args):
 def main():
     parser = argparse.ArgumentParser(description=__doc__,
                                      formatter_class=argparse.RawDescriptionHelpFormatter)
-    sub = parser.add_subparsers(dest='cmd', required=True)
+    sub = parser.add_subparsers(dest='cmd')
     p = sub.add_parser('collect', help='slim one host\'s spider-json into scripts/inventory/')
     p.add_argument('arch', help='micro-architecture or host label, e.g. zen4')
     p.add_argument('os', help='OS id and version, e.g. ubuntu_24.04')
@@ -382,6 +382,8 @@ def main():
     p.add_argument('--docs-dir', default=DOCS_DIR, help='output dir (default docs/sw_inventory)')
     p.set_defaults(func=cmd_build)
     args = parser.parse_args()
+    if args.cmd is None:            # no command: merge everything in scripts/inventory/
+        args = parser.parse_args(['build'])
     args.func(args)
 
 
