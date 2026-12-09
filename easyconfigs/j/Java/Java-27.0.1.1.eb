@@ -15,7 +15,7 @@ _tarball_tmpl = f'OpenJDK{_java_version}U-jdk_{{}}_linux_hotspot_{version}_{_bui
 # Using the Adoptium Eclipse Temurin builds, recommended by https://whichjdk.com/#distributions
 source_urls = [f'https://github.com/adoptium/temurin{_java_version}-binaries/releases/download/'
                f'jdk-{version}+{_build_version}/']
-# CVE-2026-114938 Patched version OpenJDK27U-jdk_x64_linux_hotspot_27.0.1.0.2_1.tar.gz
+# CVE-2026-114938 Patched version OpenJDK27U-jdk_x64_linux_hotspot_27.0.1.1_4.tar.gz
 
 
 sources = [_tarball_tmpl.format('%(jdkarch)s')]
