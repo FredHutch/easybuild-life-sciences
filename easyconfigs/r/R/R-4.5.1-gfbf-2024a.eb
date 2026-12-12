@@ -1,0 +1,271 @@
+name = 'R'
+version = '4.5.1'
+
+homepage = 'https://www.r-project.org/'
+description = """R is a free software environment for statistical computing
+ and graphics."""
+
+toolchain = {'name': 'gfbf', 'version': '2024a'}
+
+source_urls = ['https://cloud.r-project.org/src/base/R-%(version_major)s']
+sources = [SOURCE_TAR_GZ]
+
+builddependencies = [
+    ('pkgconf', '2.2.0'),
+    ('Autotools', '20231222'),
+]
+dependencies = [
+    ('X11', '20240607'),
+    ('Mesa', '24.1.3'),
+    ('libGLU', '9.0.3'),
+    ('cairo', '1.18.0'),
+    ('libreadline', '8.2'),
+    ('ncurses', '6.5'),
+    ('bzip2', '1.0.8'),
+    ('XZ', '5.4.5'),
+    ('zlib', '1.3.1'),
+    ('SQLite', '3.45.3'),
+    ('PCRE2', '10.43'),
+    ('libpng', '1.6.43'),  # for plotting in R
+    ('libjpeg-turbo', '3.0.1'),  # for plottting in R
+    ('LibTIFF', '4.6.0'),
+    ('Java', '21', '', SYSTEM),
+    ('libgit2', '1.8.1'),
+    ('OpenSSL', '3', '', SYSTEM),
+    ('cURL', '8.7.1'),
+    ('Tk', '8.6.14'),  # for tcltk
+    ('HarfBuzz', '9.0.0'),  # for textshaping
+    ('FriBidi', '1.0.15'),  # for textshaping
+
+]
+
+# Some R extensions (mclust, quantreg, waveslim for example) require the math library (-lm) to avoid undefined symbols.
+# Adding it to FLIBS makes sure it is present when needed.
+preconfigopts = 'export FLIBS="$FLIBS -lm" && '
+
+configopts = "--with-pic --enable-threads --enable-R-shlib"
+# some recommended packages may fail in a parallel build (e.g. Matrix), and
+# we're installing them anyway below
+configopts += " --with-recommended-packages=no"
+
+exts_default_options = {
+    'source_urls': [
+        'https://cran.r-project.org/src/contrib/Archive/%(name)s',  # package archive
+        'https://cran.r-project.org/src/contrib/',  # current version of packages
+        'https://cran.freestatistics.org/src/contrib',  # mirror alternative for current packages
+    ],
+    'source_tmpl': '%(name)s_%(version)s.tar.gz',
+}
+
+# !! order of packages is important !!
+# packages updated on 24 November 2024
+exts_list = [
+    'base',
+    'compiler',
+    'datasets',
+    'graphics',
+    'grDevices',
+    'grid',
+    'methods',
+    'parallel',
+    'splines',
+    'stats',
+    'stats4',
+    'tcltk',
+    'tools',
+    'utils',
+    ('rlang', '1.1.6', {
+    }),
+    ('Rcpp', '1.0.14', {
+    }),
+    ('R6', '2.6.1', {
+    }),
+    ('cli', '3.6.5', {
+    }),
+    ('base64enc', '0.1-3', {
+    }),
+    ('rprojroot', '2.0.4', {
+    }),
+    ('xfun', '0.52', {
+    }),
+    ('commonmark', '1.9.5', {
+    }),
+    ('highr', '0.11', {
+    }),
+    ('digest', '0.6.37', {
+    }),
+    ('desc', '1.4.3', {
+    }),
+    ('ellipsis', '0.3.2', {
+    }),
+    ('prettyunits', '1.2.0', {
+    }),
+    ('crayon', '1.5.3', {
+    }),
+    ('stringi', '1.8.7', {
+    }),
+    ('magrittr', '2.0.3', {
+    }),
+    ('evaluate', '1.0.3', {
+    }),
+    ('ps', '1.9.1', {
+    }),
+    ('processx', '3.8.6', {
+    }),
+    ('callr', '3.7.6', {
+    }),
+    ('pkgbuild', '1.4.8', {
+    }),
+    ('fs', '1.6.6', {
+    }),
+    ('utf8', '1.2.6', {
+    }),
+    ('fansi', '1.0.6', {
+    }),
+    ('pkgconfig', '2.0.3', {
+    }),
+    ('withr', '3.0.2', {
+    }),
+    ('glue', '1.8.0', {
+    }),
+    ('rstudioapi', '0.17.1', {
+    }),
+    ('lifecycle', '1.0.4', {
+    }),
+    ('pkgload', '1.4.0', {
+    }),
+    ('fastmap', '1.2.0', {
+    }),
+    ('htmltools', '0.5.8.1', {
+    }),
+    ('yaml', '2.3.10', {
+    }),
+    ('knitr', '1.50', {
+    }),
+    ('mime', '0.13', {
+    }),
+    ('praise', '1.0.0', {
+    }),
+    ('brio', '1.1.5', {
+    }),
+    ('jsonlite', '2.0.0', {
+    }),
+    ('vctrs', '0.6.5', {
+    }),
+    ('stringr', '1.5.1', {
+    }),
+    ('pillar', '1.10.2', {
+    }),
+    ('tibble', '3.3.0', {
+    }),
+    ('diffobj', '0.3.6', {
+    }),
+    ('rematch2', '2.1.2', {
+    }),
+    ('waldo', '0.6.1', {
+    }),
+    ('testthat', '3.2.3', {
+    }),
+    ('xml2', '1.3.8', {
+    }),
+    ('curl', '6.3.0', {
+    }),
+    ('sys', '3.4.3', {
+    }),
+    ('askpass', '1.2.1', {
+    }),
+    ('openssl', '2.3.3', {
+    }),
+    ('httr', '1.4.7', {
+    }),
+    ('jquerylib', '0.1.4', {
+    }),
+    ('rappdirs', '0.3.3', {
+    }),
+    ('sass', '0.4.10', {
+    }),
+    ('purrr', '1.0.4', {
+    }),
+    ('cachem', '1.1.0', {
+    }),
+    ('memoise', '2.0.1', {
+    }),
+    ('bslib', '0.9.0', {
+    }),
+    ('fontawesome', '0.5.3', {
+    }),
+    ('tinytex', '0.57', {
+    }),
+    ('rmarkdown', '2.29', {
+    }),
+    ('downlit', '0.4.4', {
+    }),
+    ('cpp11', '0.5.2', {
+    }),
+    ('systemfonts', '1.2.3', {
+    }),
+    ('textshaping', '1.0.1', {
+    }),
+    ('ragg', '1.4.0', {
+    }),
+    ('whisker', '0.4.1', {
+    }),
+    ('httr2', '1.1.2', {
+    }),
+    ('pkgdown', '2.1.3', {
+    }),
+    ('htmlwidgets', '1.6.4', {
+    }),
+    ('profvis', '0.4.0', {
+    }),
+    ('urlchecker', '1.0.1', {
+    }),
+    ('later', '1.4.2', {
+    }),
+    ('promises', '1.3.3', {
+    }),
+    ('xtable', '1.8-4', {
+    }),
+    ('httpuv', '1.6.16', {
+    }),
+    ('sourcetools', '0.1.7-1', {
+    }),
+    ('shiny', '1.10.0', {
+    }),
+    ('miniUI', '0.1.2', {
+    }),
+    ('brew', '1.0-10', {
+    }),
+    ('roxygen2', '7.3.2', {
+    }),
+    ('rversions', '2.1.2', {
+    }),
+    ('sessioninfo', '1.2.3', {
+    }),
+    ('xopen', '1.0.1', {
+    }),
+    ('rcmdcheck', '1.4.0', {
+    }),
+    ('remotes', '2.5.0', {
+    }),
+    ('clipr', '0.8.0', {
+    }),
+    ('ini', '0.3.1', {
+    }),
+    ('gitcreds', '0.1.2', {
+    }),
+    ('gh', '1.5.0', {
+    }),
+    ('credentials', '2.0.2', {
+    }),
+    ('zip', '2.3.3', {
+    }),
+    ('gert', '2.1.5', {
+    }),
+    ('usethis', '3.1.0', {
+    }),
+    ('devtools', '2.4.5', {
+    }),
+]
+
+moduleclass = 'lang'
