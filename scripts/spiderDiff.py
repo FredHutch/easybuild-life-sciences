@@ -112,6 +112,7 @@ def main():
     print(f'#   no easyconfig found: {len(not_found)}\n')
 
     def build(target, label):
+        print(f"echo 'Building: {label}'")
         print(f'eb {target} --robot >/dev/null 2>&1')
         print(f"if [[ $? == 0 ]]; then echo 'Good: {label}'; else echo 'Failed: {label}'; fi")
 

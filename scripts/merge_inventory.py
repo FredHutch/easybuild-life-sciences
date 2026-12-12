@@ -224,7 +224,7 @@ def badge(plat, extra=''):
 STYLE = """
 <style>
 :root{--navy:#1B365D;--bright-blue:#00ABC8;--vivid-yellow:#FFB500;--warm-purple:#AA4AC4;
-  --teal:#0A799A;--dark-navy:#112345}
+--light-grey:#F4F4F4;--teal:#0A799A;--dark-navy:#112345;}
 .sw-toolbar{display:flex;flex-wrap:wrap;gap:.5em;align-items:center;margin:1em 0}
 .sw-toolbar input{flex:1 1 16em;padding:.5em .7em;border:1px solid var(--teal);border-radius:4px;font-size:.9em}
 .sw-toolbar input:focus{outline:3px solid var(--vivid-yellow);outline-offset:1px}
@@ -238,7 +238,7 @@ STYLE = """
 .sw-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1em}
 @media (max-width:700px){.sw-grid{grid-template-columns:1fr}}
 .sw-card{border:1px solid #d5dbe3;border-top:4px solid var(--bright-blue);border-radius:6px;
-  padding:.9em 1em;background:#fff;box-shadow:0 1px 2px rgba(17,35,69,.08);
+  padding:.9em 1em;background:var(--light-grey);box-shadow:0 1px 2px rgba(17,35,69,.08);
   display:flex;flex-direction:column;gap:.4em;min-width:0}
 .sw-card:hover{border-top-color:var(--teal);box-shadow:0 2px 8px rgba(17,35,69,.15)}
 .sw-card[hidden]{display:none}
