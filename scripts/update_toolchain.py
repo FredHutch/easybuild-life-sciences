@@ -67,7 +67,10 @@ def main():
     toolchain = sys.argv[2]
     print(f'Module list: {project_file}  Toolchain: {toolchain}')
     ebroot = set_easyconfig_path()
-    tc_tools = Toolchain(toolchain)
+    try:
+        tc_tools = Toolchain(toolchain)
+    except ValueError as err:
+        sys.exit(f"Error: {err}")
     modules = read_project(project_file)
     find_modules(modules, tc_tools)
 
