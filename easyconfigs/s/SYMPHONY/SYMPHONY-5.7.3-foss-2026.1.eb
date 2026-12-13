@@ -30,8 +30,9 @@ dependencies = [
 configopts = ' '.join([
     # Use BLAS/LAPACK from OpenBLAS
     '--with-blas="$LIBBLAS" --with-lapack="$LIBLAPACK"',
-    # Use GLPK from EB
-    '--with-glpk',
+    # Use GLPK from EB, needed to read GMPL/AMPL files
+    # (plain --with-glpk only looks for osi-glpk, which Osi from EB does not provide)
+    '--with-glpk-lib="-lglpk" --with-gmpl',
     # Use CoinUtils from EB
     '--with-coinutils-lib="-lCoinUtils"',
     '--with-coinutils-datadir=$EBROOTCOINUTILS/share/coin/Data',
