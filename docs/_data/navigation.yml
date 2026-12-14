@@ -9,8 +9,8 @@ docs:
     children:
       - title: "Overview"
         url: /
-      - title: "Software Updates"
-        url: /updates/
+      - title: "Software Inventory"
+        url: /sw_inventory/
       - title: "Chorus - Bio Software Inventory"
         url: /sw_inventory/chorus-bio-modules-24.04/
       - title: "Chorus - Full Software Inventory"
@@ -37,8 +37,6 @@ docs:
         url: /reference-data/
       - title: "Toolchains"
         url: /toolchains/
-      - title: "Dependency Graphs"
-        url: /dot/
       - title: "About"
         url: /about/
   - title: "SciComp Managed Systems"

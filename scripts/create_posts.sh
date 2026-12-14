@@ -27,7 +27,7 @@ fi
 docs_dir=${base_dir}/docs
 posts_dir=${base_dir}/docs/_updates/
 scripts_dir=${base_dir}/scripts
-eb_dir=${base_dir}/fh_easyconfigs/
+eb_dir=${base_dir}/easyconfigs/
 
 eb_name=`basename $pkg`
 

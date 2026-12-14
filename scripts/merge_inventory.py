@@ -258,6 +258,8 @@ STYLE = """
 .sw-table th{border-bottom:2px solid var(--navy);color:var(--navy)}
 .sw-table td,.sw-table th{font-size:.8em;vertical-align:top}
 .sw-table code{white-space:nowrap}
+.sw-table .sw-badge{font-size:1em}
+.sw-table .sw-badge small{font-size:.85em}
 </style>
 """
 
