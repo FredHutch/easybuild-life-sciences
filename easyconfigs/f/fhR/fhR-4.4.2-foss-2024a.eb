@@ -321,11 +321,11 @@ exts_list = [
     ('doFuture', '1.0.1'),
     ('GPfit', '1.0-8'),
     ('sparsevctrs', '0.2.0'),
-    ('parsnip', '1.3.0'),
+    ('parsnip', '1.2.1'),
     ('modelenv', '0.2.0'),
-    ('workflows', '1.2.0'),
+    ('workflows', '1.1.4'),
     ('yardstick', '1.3.2'),
-    ('tune', '1.3.0'),
+    ('tune', '1.2.1'),
     ('workflowsets', '1.1.0'),
     ('tidyposterior', '1.0.1'),
     ('treeio', '1.30.0'),
@@ -553,7 +553,9 @@ exts_list = [
     ('paws.security.identity', '0.8.0'),
     ('paws.storage', '0.8.0'),
     ('paws', '0.8.0'),
-    ('CaSpER', 'v2.0', {
+    ('CaSpER', '0.2.0', {  # version from DESCRIPTION, checked by exts_filter
+        # src/ in the repo has Windows .o files, remove them before compiling
+        'installopts': '--preclean',
         'sources': [{
             'filename': SOURCE_TAR_GZ,
             'git_config': {
