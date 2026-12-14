@@ -486,6 +486,7 @@ exts_list = [
     ('chromVAR', '1.28.0'),
     ('RVenn', '1.1.0'),
     ('ggVennDiagram', '1.5.2'),
+    ('yulab.utils', '0.2.0'), #  overwrite R-bundle-CRAN 2024.11
     ('ChIPseeker', '1.42.1'),
     # start ArchR
     ('motifmatchr', '1.28.0'),

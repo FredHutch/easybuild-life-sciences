@@ -1,7 +1,7 @@
 {
  "arch": "skylake",
  "os": "ubuntu_24.04",
- "collected": "2026-12-09",
+ "collected": "2026-12-13",
  "modules": [
   {
    "name": "Abseil",
@@ -89,6 +89,14 @@
    "fullName": "aiohttp/3.8.5-GCCcore-12.3.0",
    "description": "Asynchronous HTTP client/server framework for asyncio and Python.",
    "url": "https://github.com/aio-libs/aiohttp",
+   "props": {}
+  },
+  {
+   "name": "AlphaFold",
+   "version": "3.0.0",
+   "fullName": "AlphaFold/3.0.0",
+   "description": "AlphaFold can predict protein structures with atomic accuracy even where no similar structure is known. AlphaFold 3 is run via Apptainer on Chorus cluster. AlphaFold 2 id deprecated.",
+   "url": "https://deepmind.com/research/case-studies/alphafold",
    "props": {}
   },
   {
@@ -407,6 +415,14 @@
    "name": "assimp",
    "version": "5.4.3-GCCcore-13.3.0",
    "fullName": "assimp/5.4.3-GCCcore-13.3.0",
+   "description": "Open Asset Import Library (assimp) is a library to import and export various 3d-model-formats including scene-post-processing to generate missing render data.",
+   "url": "https://github.com/assimp/assimp",
+   "props": {}
+  },
+  {
+   "name": "assimp",
+   "version": "6.0.5-GCCcore-15.2.0",
+   "fullName": "assimp/6.0.5-GCCcore-15.2.0",
    "description": "Open Asset Import Library (assimp) is a library to import and export various 3d-model-formats including scene-post-processing to generate missing render data.",
    "url": "https://github.com/assimp/assimp",
    "props": {}
@@ -1532,6 +1548,18 @@
    "props": {}
   },
   {
+   "name": "c-ares",
+   "version": "1.34.6-GCCcore-15.2.0",
+   "fullName": "c-ares/1.34.6-GCCcore-15.2.0",
+   "description": "c-ares is a C library for asynchronous DNS requests (including name resolves)",
+   "url": "https://c-ares.org/",
+   "props": {
+    "cpu_type": "Intel",
+    "host_os": "Ubuntu_24.04",
+    "micro_arch": "Skylake"
+   }
+  },
+  {
    "name": "cairo",
    "version": "1.17.4-GCCcore-12.2.0",
    "fullName": "cairo/1.17.4-GCCcore-12.2.0",
@@ -1586,6 +1614,18 @@
    "description": "Applet for cargo to build and install C-ABI compatible dynamic and static libraries. It produces and installs a correct pkg-config file, a static library and a dynamic library, and a C header to be used by any C (and C-compatible) software.",
    "url": "https://github.com/lu-zero/cargo-c",
    "props": {}
+  },
+  {
+   "name": "cargo-c",
+   "version": "0.10.23-GCCcore-15.2.0",
+   "fullName": "cargo-c/0.10.23-GCCcore-15.2.0",
+   "description": "Applet for cargo to build and install C-ABI compatible dynamic and static libraries. It produces and installs a correct pkg-config file, a static library and a dynamic library, and a C header to be used by any C (and C-compatible) software.",
+   "url": "https://github.com/lu-zero/cargo-c",
+   "props": {
+    "cpu_type": "Intel",
+    "host_os": "Ubuntu_24.04",
+    "micro_arch": "Skylake"
+   }
   },
   {
    "name": "Cassiopeia",
@@ -1893,6 +1933,18 @@
   },
   {
    "name": "Cgl",
+   "version": "0.60.10-foss-2026.1",
+   "fullName": "Cgl/0.60.10-foss-2026.1",
+   "description": "The COIN-OR Cut Generation Library (Cgl) is a collection of cut generators that can be used with other COIN-OR packages that make use of cuts, such as, among others, the linear solver Clp or the mixed integer linear programming solvers Cbc or BCP. Cgl uses the abstract class OsiSolverInterface (see Osi) to use or communicate with a solver. It does not directly call a solver.",
+   "url": "https://github.com/coin-or/Cgl",
+   "props": {
+    "cpu_type": "Intel",
+    "host_os": "Ubuntu_24.04",
+    "micro_arch": "Skylake"
+   }
+  },
+  {
+   "name": "Cgl",
    "version": "0.60.8-foss-2023a",
    "fullName": "Cgl/0.60.8-foss-2023a",
    "description": "The COIN-OR Cut Generation Library (Cgl) is a collection of cut generators that can be used with other COIN-OR packages that make use of cuts, such as, among others, the linear solver Clp or the mixed integer linear programming solvers Cbc or BCP. Cgl uses the abstract class OsiSolverInterface (see Osi) to use or communicate with a solver. It does not directly call a solver.",
@@ -2029,6 +2081,18 @@
   },
   {
    "name": "Clp",
+   "version": "1.17.11-foss-2026.1",
+   "fullName": "Clp/1.17.11-foss-2026.1",
+   "description": "Clp (Coin-or linear programming) is an open-source linear programming solver. It is primarily meant to be used as a callable library, but a basic, stand-alone executable version is also available.",
+   "url": "https://github.com/coin-or/Clp",
+   "props": {
+    "cpu_type": "Intel",
+    "host_os": "Ubuntu_24.04",
+    "micro_arch": "Skylake"
+   }
+  },
+  {
+   "name": "Clp",
    "version": "1.17.9-foss-2023a",
    "fullName": "Clp/1.17.9-foss-2023a",
    "description": "Clp (Coin-or linear programming) is an open-source linear programming solver. It is primarily meant to be used as a callable library, but a basic, stand-alone executable version is also available.",
@@ -2146,6 +2210,18 @@
    "description": "CoinUtils (Coin-OR Utilities) is an open-source collection of classes and functions that are generally useful to more than one COIN-OR project.",
    "url": "https://github.com/coin-or/CoinUtils",
    "props": {}
+  },
+  {
+   "name": "CoinUtils",
+   "version": "2.11.13-GCC-15.2.0",
+   "fullName": "CoinUtils/2.11.13-GCC-15.2.0",
+   "description": "CoinUtils (Coin-OR Utilities) is an open-source collection of classes and functions that are generally useful to more than one COIN-OR project.",
+   "url": "https://github.com/coin-or/CoinUtils",
+   "props": {
+    "cpu_type": "Intel",
+    "host_os": "Ubuntu_24.04",
+    "micro_arch": "Skylake"
+   }
   },
   {
    "name": "Compress-Raw-Zlib",
@@ -2668,6 +2744,18 @@
    "props": {}
   },
   {
+   "name": "dav1d",
+   "version": "1.5.3-GCCcore-15.2.0",
+   "fullName": "dav1d/1.5.3-GCCcore-15.2.0",
+   "description": "dav1d is an AV1 cross-platform decoder, open-source, and focused on speed and correctness.",
+   "url": "https://code.videolan.org/videolan/dav1d",
+   "props": {
+    "cpu_type": "Intel",
+    "host_os": "Ubuntu_24.04",
+    "micro_arch": "Skylake"
+   }
+  },
+  {
    "name": "DB",
    "version": "18.1.40-GCCcore-12.2.0",
    "fullName": "DB/18.1.40-GCCcore-12.2.0",
@@ -2746,6 +2834,18 @@
    "description": "D-Bus is a message bus system, a simple way for applications to talk to one another. In addition to interprocess communication, D-Bus helps coordinate process lifecycle; it makes it simple and reliable to code a \"single instance\" application or daemon, and to launch applications and daemons on demand when their services are needed.",
    "url": "https://dbus.freedesktop.org/",
    "props": {}
+  },
+  {
+   "name": "DBus",
+   "version": "1.16.2-GCCcore-15.2.0",
+   "fullName": "DBus/1.16.2-GCCcore-15.2.0",
+   "description": "D-Bus is a message bus system, a simple way for applications to talk to one another. In addition to interprocess communication, D-Bus helps coordinate process lifecycle; it makes it simple and reliable to code a \"single instance\" application or daemon, and to launch applications and daemons on demand when their services are needed.",
+   "url": "https://dbus.freedesktop.org/",
+   "props": {
+    "cpu_type": "Intel",
+    "host_os": "Ubuntu_24.04",
+    "micro_arch": "Skylake"
+   }
   },
   {
    "name": "dcm2niix",
@@ -2943,6 +3043,14 @@
    "name": "double-conversion",
    "version": "3.3.0-GCCcore-13.3.0",
    "fullName": "double-conversion/3.3.0-GCCcore-13.3.0",
+   "description": "Efficient binary-decimal and decimal-binary conversion routines for IEEE doubles.",
+   "url": "https://github.com/google/double-conversion",
+   "props": {}
+  },
+  {
+   "name": "double-conversion",
+   "version": "3.4.0-GCCcore-15.2.0",
+   "fullName": "double-conversion/3.4.0-GCCcore-15.2.0",
    "description": "Efficient binary-decimal and decimal-binary conversion routines for IEEE doubles.",
    "url": "https://github.com/google/double-conversion",
    "props": {}
@@ -3388,6 +3496,18 @@
    "props": {}
   },
   {
+   "name": "ffnvcodec",
+   "version": "13.0.19.0",
+   "fullName": "ffnvcodec/13.0.19.0",
+   "description": "FFmpeg nvidia headers. Adds support for nvenc and nvdec. Requires Nvidia GPU and drivers to be present (picked up dynamically).",
+   "url": "https://git.videolan.org/?p=ffmpeg/nv-codec-headers.git",
+   "props": {
+    "cpu_type": "Intel",
+    "host_os": "Ubuntu_24.04",
+    "micro_arch": "Skylake"
+   }
+  },
+  {
    "name": "FFTW",
    "version": "3.3.10-GCC-12.2.0",
    "fullName": "FFTW/3.3.10-GCC-12.2.0",
@@ -3493,11 +3613,15 @@
   },
   {
    "name": "fhR",
-   "version": "4.4.2-foss-2024a-R-4.4.2",
-   "fullName": "fhR/4.4.2-foss-2024a-R-4.4.2",
+   "version": "4.4.2-foss-2024a",
+   "fullName": "fhR/4.4.2-foss-2024a",
    "description": "R is a free software environment for statistical computing and graphics.",
    "url": "http://www.r-project.org/",
-   "props": {}
+   "props": {
+    "cpu_type": "Intel",
+    "host_os": "Ubuntu_24.04",
+    "micro_arch": "Skylake"
+   }
   },
   {
    "name": "fhTorch",
@@ -5132,6 +5256,14 @@
    "props": {}
   },
   {
+   "name": "graphite2",
+   "version": "1.3.15-GCCcore-15.2.0",
+   "fullName": "graphite2/1.3.15-GCCcore-15.2.0",
+   "description": "Graphite is a \"smart font\" system developed specifically to handle the complexities of lesser-known languages of the world.",
+   "url": "https://scripts.sil.org/cms/scripts/page.php?site_id=projects&item_id=graphite_home",
+   "props": {}
+  },
+  {
    "name": "Graphviz",
    "version": "10.0.1-GCCcore-13.2.0",
    "fullName": "Graphviz/10.0.1-GCCcore-13.2.0",
@@ -5796,6 +5928,18 @@
    "props": {}
   },
   {
+   "name": "html5lib",
+   "version": "1.1-GCCcore-15.2.0",
+   "fullName": "html5lib/1.1-GCCcore-15.2.0",
+   "description": "html5lib is a pure-python library for parsing HTML. It is designed to conform to the WHATWG HTML specification, as is implemented by all major web browsers.",
+   "url": "https://github.com/html5lib/html5lib-python",
+   "props": {
+    "cpu_type": "Intel",
+    "host_os": "Ubuntu_24.04",
+    "micro_arch": "Skylake"
+   }
+  },
+  {
    "name": "HTSlib",
    "version": "1.17-GCC-12.2.0",
    "fullName": "HTSlib/1.17-GCC-12.2.0",
@@ -6287,6 +6431,14 @@
    "name": "JAGS",
    "version": "4.3.2-foss-2024a",
    "fullName": "JAGS/4.3.2-foss-2024a",
+   "description": "JAGS is Just Another Gibbs Sampler. It is a program for analysis of Bayesian hierarchical models using Markov Chain Monte Carlo (MCMC) simulation",
+   "url": "http://mcmc-jags.sourceforge.net/",
+   "props": {}
+  },
+  {
+   "name": "JAGS",
+   "version": "4.3.2-foss-2026.1",
+   "fullName": "JAGS/4.3.2-foss-2026.1",
    "description": "JAGS is Just Another Gibbs Sampler. It is a program for analysis of Bayesian hierarchical models using Markov Chain Monte Carlo (MCMC) simulation",
    "url": "http://mcmc-jags.sourceforge.net/",
    "props": {}
@@ -6978,6 +7130,18 @@
    "description": "Asynchronous input/output library that uses the kernels native interface.",
    "url": "https://pagure.io/libaio",
    "props": {}
+  },
+  {
+   "name": "libaom",
+   "version": "3.14.0-GCCcore-15.2.0",
+   "fullName": "libaom/3.14.0-GCCcore-15.2.0",
+   "description": "",
+   "url": "https://aomedia.googlesource.com/aom/",
+   "props": {
+    "cpu_type": "Intel",
+    "host_os": "Ubuntu_24.04",
+    "micro_arch": "Skylake"
+   }
   },
   {
    "name": "libarchive",
@@ -8016,6 +8180,18 @@
    "props": {}
   },
   {
+   "name": "librsvg",
+   "version": "2.62.3-GCCcore-15.2.0",
+   "fullName": "librsvg/2.62.3-GCCcore-15.2.0",
+   "description": "Librsvg is a library to render SVG files using cairo.",
+   "url": "https://wiki.gnome.org/Projects/LibRsvg",
+   "props": {
+    "cpu_type": "Intel",
+    "host_os": "Ubuntu_24.04",
+    "micro_arch": "Skylake"
+   }
+  },
+  {
    "name": "libsigc++",
    "version": "3.6.0-GCCcore-12.3.0",
    "fullName": "libsigc++/3.6.0-GCCcore-12.3.0",
@@ -8342,6 +8518,18 @@
    "description": "Ogg Vorbis is a fully open, non-proprietary, patent-and-royalty-free, general-purpose compressed audio format",
    "url": "https://xiph.org/vorbis/",
    "props": {}
+  },
+  {
+   "name": "libvpx",
+   "version": "1.16.0-GCCcore-15.2.0",
+   "fullName": "libvpx/1.16.0-GCCcore-15.2.0",
+   "description": "VPx are open and royalty free video compression formats owned by Google.",
+   "url": "http://www.webmproject.org",
+   "props": {
+    "cpu_type": "Intel",
+    "host_os": "Ubuntu_24.04",
+    "micro_arch": "Skylake"
+   }
   },
   {
    "name": "libwebp",
@@ -9528,12 +9716,36 @@
    "props": {}
   },
   {
+   "name": "METIS",
+   "version": "5.1.0-GCCcore-15.2.0",
+   "fullName": "METIS/5.1.0-GCCcore-15.2.0",
+   "description": "METIS is a set of serial programs for partitioning graphs, partitioning finite element meshes, and producing fill reducing orderings for sparse matrices. The algorithms implemented in METIS are based on the multilevel recursive-bisection, multilevel k-way, and multi-constraint partitioning schemes.",
+   "url": "https://karypis.github.io/glaros/projects/gp.html",
+   "props": {
+    "cpu_type": "Intel",
+    "host_os": "Ubuntu_24.04",
+    "micro_arch": "Skylake"
+   }
+  },
+  {
    "name": "Miniforge3",
    "version": "24.1.2-0",
    "fullName": "Miniforge3/24.1.2-0",
    "description": "Miniforge is a free minimal installer for conda and Mamba specific to conda-forge.",
    "url": "https://github.com/conda-forge/miniforge",
    "props": {}
+  },
+  {
+   "name": "Miniforge3",
+   "version": "24.11.3-0",
+   "fullName": "Miniforge3/24.11.3-0",
+   "description": "Miniforge is a free minimal installer for conda and Mamba specific to conda-forge.",
+   "url": "https://github.com/conda-forge/miniforge",
+   "props": {
+    "cpu_type": "Intel",
+    "host_os": "Ubuntu_24.04",
+    "micro_arch": "Skylake"
+   }
   },
   {
    "name": "minimap2",
@@ -9606,6 +9818,18 @@
    "description": "For now it's quit simple and get_path_info() method returns information about given path. It can be either a directory or a file path.",
    "url": "https://pypi.org/project/mpath/",
    "props": {}
+  },
+  {
+   "name": "mpath",
+   "version": "1.1.3-GCCcore-12.3.0",
+   "fullName": "mpath/1.1.3-GCCcore-12.3.0",
+   "description": "For now it's quit simple and get_path_info() method returns information about given path. It can be either a directory or a file path.",
+   "url": "https://pypi.org/project/mpath/",
+   "props": {
+    "cpu_type": "Intel",
+    "host_os": "Ubuntu_24.04",
+    "micro_arch": "Skylake"
+   }
   },
   {
    "name": "MPC",
@@ -9822,6 +10046,18 @@
    "description": "A parallel sparse direct solver",
    "url": "https://mumps-solver.org",
    "props": {}
+  },
+  {
+   "name": "MUMPS",
+   "version": "5.9.1-foss-2026.1-metis",
+   "fullName": "MUMPS/5.9.1-foss-2026.1-metis",
+   "description": "A parallel sparse direct solver",
+   "url": "https://mumps-solver.org",
+   "props": {
+    "cpu_type": "Intel",
+    "host_os": "Ubuntu_24.04",
+    "micro_arch": "Skylake"
+   }
   },
   {
    "name": "MUSCLE",
@@ -10248,6 +10484,18 @@
    "props": {}
   },
   {
+   "name": "nichenetr",
+   "version": "2.2.0-foss-2024a-R-4.4.2",
+   "fullName": "nichenetr/2.2.0-foss-2024a-R-4.4.2",
+   "description": "R implementation of the NicheNet method, to predict active ligand-target links between interacting cells",
+   "url": "https://github.com/saeyslab/nichenetr",
+   "props": {
+    "cpu_type": "Intel",
+    "host_os": "Ubuntu_24.04",
+    "micro_arch": "Skylake"
+   }
+  },
+  {
    "name": "Ninja",
    "version": "1.11.1-GCCcore-12.2.0",
    "fullName": "Ninja/1.11.1-GCCcore-12.2.0",
@@ -10448,9 +10696,25 @@
    "props": {}
   },
   {
+   "name": "NSPR",
+   "version": "4.39-GCCcore-15.2.0",
+   "fullName": "NSPR/4.39-GCCcore-15.2.0",
+   "description": "Netscape Portable Runtime (NSPR) provides a platform-neutral API for system level and libc-like functions.",
+   "url": "https://developer.mozilla.org/en-US/docs/Mozilla/Projects/NSPR",
+   "props": {}
+  },
+  {
    "name": "NSS",
    "version": "3.104-GCCcore-13.3.0",
    "fullName": "NSS/3.104-GCCcore-13.3.0",
+   "description": "Network Security Services (NSS) is a set of libraries designed to support cross-platform development of security-enabled client and server applications.",
+   "url": "https://developer.mozilla.org/en-US/docs/Mozilla/Projects/NSS",
+   "props": {}
+  },
+  {
+   "name": "NSS",
+   "version": "3.119-GCCcore-15.2.0",
+   "fullName": "NSS/3.119-GCCcore-15.2.0",
    "description": "Network Security Services (NSS) is a set of libraries designed to support cross-platform development of security-enabled client and server applications.",
    "url": "https://developer.mozilla.org/en-US/docs/Mozilla/Projects/NSS",
    "props": {}
@@ -10712,6 +10976,18 @@
    "props": {}
   },
   {
+   "name": "OpenH264",
+   "version": "2.6.0-GCCcore-15.2.0",
+   "fullName": "OpenH264/2.6.0-GCCcore-15.2.0",
+   "description": "Open Source H.264 Codec",
+   "url": "https://github.com/cisco/openh264",
+   "props": {
+    "cpu_type": "Intel",
+    "host_os": "Ubuntu_24.04",
+    "micro_arch": "Skylake"
+   }
+  },
+  {
    "name": "OpenJPEG",
    "version": "2.5.0-GCCcore-12.2.0",
    "fullName": "OpenJPEG/2.5.0-GCCcore-12.2.0",
@@ -10950,6 +11226,18 @@
    "description": "Osi (Open Solver Interface) provides an abstract base class to a generic linear programming (LP) solver, along with derived classes for specific solvers. Many applications may be able to use the Osi to insulate themselves from a specific LP solver. That is, programs written to the OSI standard may be linked to any solver with an OSI interface and should produce correct results. The OSI has been significantly extended compared to its first incarnation. Currently, the OSI supports linear programming solvers and has rudimentary support for integer programming.",
    "url": "https://github.com/coin-or/Osi",
    "props": {}
+  },
+  {
+   "name": "Osi",
+   "version": "0.108.12-GCC-15.2.0",
+   "fullName": "Osi/0.108.12-GCC-15.2.0",
+   "description": "Osi (Open Solver Interface) provides an abstract base class to a generic linear programming (LP) solver, along with derived classes for specific solvers. Many applications may be able to use the Osi to insulate themselves from a specific LP solver. That is, programs written to the OSI standard may be linked to any solver with an OSI interface and should produce correct results. The OSI has been significantly extended compared to its first incarnation. Currently, the OSI supports linear programming solvers and has rudimentary support for integer programming.",
+   "url": "https://github.com/coin-or/Osi",
+   "props": {
+    "cpu_type": "Intel",
+    "host_os": "Ubuntu_24.04",
+    "micro_arch": "Skylake"
+   }
   },
   {
    "name": "Osi",
@@ -13081,6 +13369,18 @@
   },
   {
    "name": "R-bundle-Bioconductor",
+   "version": "3.19-foss-2023b-R-4.4.1",
+   "fullName": "R-bundle-Bioconductor/3.19-foss-2023b-R-4.4.1",
+   "description": "Bioconductor provides tools for the analysis and coprehension of high-throughput genomic data.",
+   "url": "https://bioconductor.org",
+   "props": {
+    "cpu_type": "Intel",
+    "host_os": "Ubuntu_24.04",
+    "micro_arch": "Skylake"
+   }
+  },
+  {
+   "name": "R-bundle-Bioconductor",
    "version": "3.20-foss-2024a-R-4.4.2",
    "fullName": "R-bundle-Bioconductor/3.20-foss-2024a-R-4.4.2",
    "description": "Bioconductor provides tools for the analysis and coprehension of high-throughput genomic data.",
@@ -13109,7 +13409,11 @@
    "fullName": "R-bundle-CRAN/2024.06-foss-2023b",
    "description": "Bundle of R packages from CRAN",
    "url": "https://www.r-project.org/",
-   "props": {}
+   "props": {
+    "cpu_type": "Intel",
+    "host_os": "Ubuntu_24.04",
+    "micro_arch": "Skylake"
+   }
   },
   {
    "name": "R-bundle-CRAN",
@@ -13291,6 +13595,14 @@
    "name": "re2c",
    "version": "3.1-GCCcore-13.3.0",
    "fullName": "re2c/3.1-GCCcore-13.3.0",
+   "description": "re2c is a free and open-source lexer generator for C and C++. Its main goal is generating fast lexers: at least as fast as their reasonably optimized hand-coded counterparts. Instead of using traditional table-driven approach, re2c encodes the generated finite state automata directly in the form of conditional jumps and comparisons.",
+   "url": "https://re2c.org",
+   "props": {}
+  },
+  {
+   "name": "re2c",
+   "version": "4.5.1-GCCcore-15.2.0",
+   "fullName": "re2c/4.5.1-GCCcore-15.2.0",
    "description": "re2c is a free and open-source lexer generator for C and C++. Its main goal is generating fast lexers: at least as fast as their reasonably optimized hand-coded counterparts. Instead of using traditional table-driven approach, re2c encodes the generated finite state automata directly in the form of conditional jumps and comparisons.",
    "url": "https://re2c.org",
    "props": {}
@@ -13921,6 +14233,18 @@
   },
   {
    "name": "SCOTCH",
+   "version": "7.0.11-gompi-2026.1",
+   "fullName": "SCOTCH/7.0.11-gompi-2026.1",
+   "description": "Software package and libraries for sequential and parallel graph partitioning, static mapping, and sparse matrix block ordering, and sequential mesh and hypergraph partitioning.",
+   "url": "https://www.labri.fr/perso/pelegrin/scotch/",
+   "props": {
+    "cpu_type": "Intel",
+    "host_os": "Ubuntu_24.04",
+    "micro_arch": "Skylake"
+   }
+  },
+  {
+   "name": "SCOTCH",
    "version": "7.0.3-gompi-2022b",
    "fullName": "SCOTCH/7.0.3-gompi-2022b",
    "description": "Software package and libraries for sequential and parallel graph partitioning, static mapping, and sparse matrix block ordering, and sequential mesh and hypergraph partitioning.",
@@ -14014,6 +14338,18 @@
    "description": "SDL: Simple DirectMedia Layer, a cross-platform multimedia library",
    "url": "https://www.libsdl.org/",
    "props": {}
+  },
+  {
+   "name": "SDL2",
+   "version": "2.32.10-GCCcore-15.2.0",
+   "fullName": "SDL2/2.32.10-GCCcore-15.2.0",
+   "description": "SDL: Simple DirectMedia Layer, a cross-platform multimedia library",
+   "url": "https://www.libsdl.org/",
+   "props": {
+    "cpu_type": "Intel",
+    "host_os": "Ubuntu_24.04",
+    "micro_arch": "Skylake"
+   }
   },
   {
    "name": "Seaborn",
@@ -14600,17 +14936,17 @@
    "props": {}
   },
   {
-   "name": "svaba",
+   "name": "SvABA",
    "version": "1.3.0-GCC-14.2.0",
-   "fullName": "svaba/1.3.0-GCC-14.2.0",
+   "fullName": "SvABA/1.3.0-GCC-14.2.0",
    "description": "SvABA - Structural variation and indel analysis by assembly",
    "url": "https://github.com/walaj/svaba",
    "props": {}
   },
   {
-   "name": "SvABA",
+   "name": "svaba",
    "version": "1.3.0-GCC-14.2.0",
-   "fullName": "SvABA/1.3.0-GCC-14.2.0",
+   "fullName": "svaba/1.3.0-GCC-14.2.0",
    "description": "SvABA - Structural variation and indel analysis by assembly",
    "url": "https://github.com/walaj/svaba",
    "props": {}
@@ -14630,6 +14966,18 @@
    "description": "SVIM (pronounced swim) is a structural variant caller for third-generation sequencing reads. It is able to detect and classify the following six classes of structural variation: deletions, insertions, inversions, tandem duplications, interspersed duplications and translocations.",
    "url": "https://github.com/eldariont/svim",
    "props": {}
+  },
+  {
+   "name": "SVT-AV1",
+   "version": "4.1.0-GCCcore-15.2.0",
+   "fullName": "SVT-AV1/4.1.0-GCCcore-15.2.0",
+   "description": "The Scalable Video Technology for AV1 (SVT-AV1 Encoder) is an AV1-compliant software encoder library. The work on the SVT-AV1 encoder targets the development of a production-quality AV1-encoder with performance levels applicable to a wide range of applications, from premium VOD to real-time and live encoding/transcoding.",
+   "url": "https://gitlab.com/AOMediaCodec/SVT-AV1",
+   "props": {
+    "cpu_type": "Intel",
+    "host_os": "Ubuntu_24.04",
+    "micro_arch": "Skylake"
+   }
   },
   {
    "name": "SWIG",
@@ -14686,6 +15034,30 @@
    "description": "SYMPHONY is an open-source solver for mixed-integer linear programs (MILPs) written in C.",
    "url": "https://github.com/coin-or/SYMPHONY/wiki",
    "props": {}
+  },
+  {
+   "name": "SYMPHONY",
+   "version": "5.7.2-foss-2024a",
+   "fullName": "SYMPHONY/5.7.2-foss-2024a",
+   "description": "SYMPHONY is an open-source solver for mixed-integer linear programs (MILPs) written in C.",
+   "url": "https://github.com/coin-or/SYMPHONY/wiki",
+   "props": {
+    "cpu_type": "Intel",
+    "host_os": "Ubuntu_24.04",
+    "micro_arch": "Skylake"
+   }
+  },
+  {
+   "name": "SYMPHONY",
+   "version": "5.7.3-foss-2026.1",
+   "fullName": "SYMPHONY/5.7.3-foss-2026.1",
+   "description": "SYMPHONY is an open-source solver for mixed-integer linear programs (MILPs) written in C.",
+   "url": "https://github.com/coin-or/SYMPHONY/wiki",
+   "props": {
+    "cpu_type": "Intel",
+    "host_os": "Ubuntu_24.04",
+    "micro_arch": "Skylake"
+   }
   },
   {
    "name": "sympy",
@@ -15776,6 +16148,18 @@
    "props": {}
   },
   {
+   "name": "Vulkan",
+   "version": "1.4.352-GCCcore-15.2.0",
+   "fullName": "Vulkan/1.4.352-GCCcore-15.2.0",
+   "description": "Vulkan headers, ICDs, and tools",
+   "url": "https://github.com/KhronosGroup",
+   "props": {
+    "cpu_type": "Intel",
+    "host_os": "Ubuntu_24.04",
+    "micro_arch": "Skylake"
+   }
+  },
+  {
    "name": "wandb",
    "version": "0.16.1-GCC-12.3.0",
    "fullName": "wandb/0.16.1-GCC-12.3.0",
@@ -15958,6 +16342,18 @@
    "description": "x264 is a free software library and application for encoding video streams into the H.264/MPEG-4 AVC compression format, and is released under the terms of the GNU GPL.",
    "url": "https://www.videolan.org/developers/x264.html",
    "props": {}
+  },
+  {
+   "name": "x264",
+   "version": "20250831-GCCcore-15.2.0",
+   "fullName": "x264/20250831-GCCcore-15.2.0",
+   "description": "x264 is a free software library and application for encoding video streams into the H.264/MPEG-4 AVC compression format, and is released under the terms of the GNU GPL.",
+   "url": "https://www.videolan.org/developers/x264.html",
+   "props": {
+    "cpu_type": "Intel",
+    "host_os": "Ubuntu_24.04",
+    "micro_arch": "Skylake"
+   }
   },
   {
    "name": "x265",
