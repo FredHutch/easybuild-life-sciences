@@ -1,7 +1,7 @@
 {
  "arch": "skylake",
  "os": "ubuntu_24.04",
- "collected": "2026-12-13",
+ "collected": "2026-12-16",
  "modules": [
   {
    "name": "Abseil",
@@ -452,6 +452,18 @@
    "props": {}
   },
   {
+   "name": "at-spi2-atk",
+   "version": "2.38.0-GCCcore-15.2.0",
+   "fullName": "at-spi2-atk/2.38.0-GCCcore-15.2.0",
+   "description": "AT-SPI 2 toolkit bridge",
+   "url": "https://wiki.gnome.org/Accessibility",
+   "props": {
+    "micro_arch": "Skylake",
+    "host_os": "Ubuntu_24.04",
+    "cpu_type": "Intel"
+   }
+  },
+  {
    "name": "at-spi2-core",
    "version": "2.49.91-GCCcore-12.3.0",
    "fullName": "at-spi2-core/2.49.91-GCCcore-12.3.0",
@@ -468,6 +480,18 @@
    "props": {}
   },
   {
+   "name": "at-spi2-core",
+   "version": "2.56.2-GCCcore-15.2.0",
+   "fullName": "at-spi2-core/2.56.2-GCCcore-15.2.0",
+   "description": "Assistive Technology Service Provider Interface.",
+   "url": "https://wiki.gnome.org/Accessibility",
+   "props": {
+    "micro_arch": "Skylake",
+    "host_os": "Ubuntu_24.04",
+    "cpu_type": "Intel"
+   }
+  },
+  {
    "name": "ATK",
    "version": "2.38.0-GCCcore-12.3.0",
    "fullName": "ATK/2.38.0-GCCcore-12.3.0",
@@ -482,6 +506,18 @@
    "description": "ATK provides the set of accessibility interfaces that are implemented by other toolkits and applications. Using the ATK interfaces, accessibility tools have full access to view and control running applications.",
    "url": "https://developer.gnome.org/atk/",
    "props": {}
+  },
+  {
+   "name": "ATK",
+   "version": "2.38.0-GCCcore-15.2.0",
+   "fullName": "ATK/2.38.0-GCCcore-15.2.0",
+   "description": "ATK provides the set of accessibility interfaces that are implemented by other toolkits and applications. Using the ATK interfaces, accessibility tools have full access to view and control running applications.",
+   "url": "https://developer.gnome.org/atk/",
+   "props": {
+    "micro_arch": "Skylake",
+    "host_os": "Ubuntu_24.04",
+    "cpu_type": "Intel"
+   }
   },
   {
    "name": "attr",
@@ -1554,9 +1590,9 @@
    "description": "c-ares is a C library for asynchronous DNS requests (including name resolves)",
    "url": "https://c-ares.org/",
    "props": {
-    "cpu_type": "Intel",
+    "micro_arch": "Skylake",
     "host_os": "Ubuntu_24.04",
-    "micro_arch": "Skylake"
+    "cpu_type": "Intel"
    }
   },
   {
@@ -1622,9 +1658,9 @@
    "description": "Applet for cargo to build and install C-ABI compatible dynamic and static libraries. It produces and installs a correct pkg-config file, a static library and a dynamic library, and a C header to be used by any C (and C-compatible) software.",
    "url": "https://github.com/lu-zero/cargo-c",
    "props": {
-    "cpu_type": "Intel",
+    "micro_arch": "Skylake",
     "host_os": "Ubuntu_24.04",
-    "micro_arch": "Skylake"
+    "cpu_type": "Intel"
    }
   },
   {
@@ -1778,6 +1814,18 @@
    "description": "Cell Ranger is a set of analysis pipelines that process Chromium single-cell RNA-seq output to align reads, generate gene-cell matrices and perform clustering and gene expression analysis.",
    "url": "https://support.10xgenomics.com/single-cell-gene-expression/software/pipelines/latest/what-is-cell-ranger",
    "props": {}
+  },
+  {
+   "name": "CellRanger",
+   "version": "11.0.0",
+   "fullName": "CellRanger/11.0.0",
+   "description": "Cell Ranger is a set of analysis pipelines for processing Chromium single cell data. It performs barcode processing and UMI counting to quantify gene expression (from 3', 5', and Flex assays), assembles V(D)J immune receptor sequences, and analyzes Feature Barcode data for applications such as cell surface protein analysis and sample multiplexing.",
+   "url": "https://www.10xgenomics.com/support/software/cell-ranger/latest",
+   "props": {
+    "micro_arch": "Skylake",
+    "host_os": "Ubuntu_24.04",
+    "cpu_type": "Intel"
+   }
   },
   {
    "name": "CellRanger",
@@ -1938,9 +1986,9 @@
    "description": "The COIN-OR Cut Generation Library (Cgl) is a collection of cut generators that can be used with other COIN-OR packages that make use of cuts, such as, among others, the linear solver Clp or the mixed integer linear programming solvers Cbc or BCP. Cgl uses the abstract class OsiSolverInterface (see Osi) to use or communicate with a solver. It does not directly call a solver.",
    "url": "https://github.com/coin-or/Cgl",
    "props": {
-    "cpu_type": "Intel",
+    "micro_arch": "Skylake",
     "host_os": "Ubuntu_24.04",
-    "micro_arch": "Skylake"
+    "cpu_type": "Intel"
    }
   },
   {
@@ -2086,9 +2134,9 @@
    "description": "Clp (Coin-or linear programming) is an open-source linear programming solver. It is primarily meant to be used as a callable library, but a basic, stand-alone executable version is also available.",
    "url": "https://github.com/coin-or/Clp",
    "props": {
-    "cpu_type": "Intel",
+    "micro_arch": "Skylake",
     "host_os": "Ubuntu_24.04",
-    "micro_arch": "Skylake"
+    "cpu_type": "Intel"
    }
   },
   {
@@ -2116,19 +2164,19 @@
    "props": {}
   },
   {
-   "name": "cmake",
-   "version": "3.24.3-GCCcore-12.2.0",
-   "fullName": "cmake/3.24.3-GCCcore-12.2.0",
-   "description": "Python cmake module CMake, the cross-platform, open-source build system. CMake is a family of tools designed to build, test and package software.",
-   "url": "https://cmake.org",
-   "props": {}
-  },
-  {
    "name": "CMake",
    "version": "3.24.3-GCCcore-12.2.0",
    "fullName": "CMake/3.24.3-GCCcore-12.2.0",
    "description": "CMake, the cross-platform, open-source build system. CMake is a family of tools designed to build, test and package software.",
    "url": "https://www.cmake.org",
+   "props": {}
+  },
+  {
+   "name": "cmake",
+   "version": "3.24.3-GCCcore-12.2.0",
+   "fullName": "cmake/3.24.3-GCCcore-12.2.0",
+   "description": "Python cmake module CMake, the cross-platform, open-source build system. CMake is a family of tools designed to build, test and package software.",
+   "url": "https://cmake.org",
    "props": {}
   },
   {
@@ -2218,9 +2266,9 @@
    "description": "CoinUtils (Coin-OR Utilities) is an open-source collection of classes and functions that are generally useful to more than one COIN-OR project.",
    "url": "https://github.com/coin-or/CoinUtils",
    "props": {
-    "cpu_type": "Intel",
+    "micro_arch": "Skylake",
     "host_os": "Ubuntu_24.04",
-    "micro_arch": "Skylake"
+    "cpu_type": "Intel"
    }
   },
   {
@@ -2750,9 +2798,9 @@
    "description": "dav1d is an AV1 cross-platform decoder, open-source, and focused on speed and correctness.",
    "url": "https://code.videolan.org/videolan/dav1d",
    "props": {
-    "cpu_type": "Intel",
+    "micro_arch": "Skylake",
     "host_os": "Ubuntu_24.04",
-    "micro_arch": "Skylake"
+    "cpu_type": "Intel"
    }
   },
   {
@@ -2842,9 +2890,9 @@
    "description": "D-Bus is a message bus system, a simple way for applications to talk to one another. In addition to interprocess communication, D-Bus helps coordinate process lifecycle; it makes it simple and reliable to code a \"single instance\" application or daemon, and to launch applications and daemons on demand when their services are needed.",
    "url": "https://dbus.freedesktop.org/",
    "props": {
-    "cpu_type": "Intel",
+    "micro_arch": "Skylake",
     "host_os": "Ubuntu_24.04",
-    "micro_arch": "Skylake"
+    "cpu_type": "Intel"
    }
   },
   {
@@ -3464,6 +3512,18 @@
    "props": {}
   },
   {
+   "name": "FFmpeg",
+   "version": "8.1.1-GCCcore-15.2.0",
+   "fullName": "FFmpeg/8.1.1-GCCcore-15.2.0",
+   "description": "A complete, cross-platform solution to record, convert and stream audio and video.",
+   "url": "https://www.ffmpeg.org/",
+   "props": {
+    "micro_arch": "Skylake",
+    "host_os": "Ubuntu_24.04",
+    "cpu_type": "Intel"
+   }
+  },
+  {
    "name": "ffnvcodec",
    "version": "11.1.5.2",
    "fullName": "ffnvcodec/11.1.5.2",
@@ -3502,9 +3562,9 @@
    "description": "FFmpeg nvidia headers. Adds support for nvenc and nvdec. Requires Nvidia GPU and drivers to be present (picked up dynamically).",
    "url": "https://git.videolan.org/?p=ffmpeg/nv-codec-headers.git",
    "props": {
-    "cpu_type": "Intel",
+    "micro_arch": "Skylake",
     "host_os": "Ubuntu_24.04",
-    "micro_arch": "Skylake"
+    "cpu_type": "Intel"
    }
   },
   {
@@ -3618,9 +3678,21 @@
    "description": "R is a free software environment for statistical computing and graphics.",
    "url": "http://www.r-project.org/",
    "props": {
-    "cpu_type": "Intel",
+    "micro_arch": "Skylake",
     "host_os": "Ubuntu_24.04",
-    "micro_arch": "Skylake"
+    "cpu_type": "Intel"
+   }
+  },
+  {
+   "name": "fhR",
+   "version": "4.6.1-foss-2026.1",
+   "fullName": "fhR/4.6.1-foss-2026.1",
+   "description": "Fred Hutch R is a custom collection of R and BioConductor libraries.",
+   "url": "http://www.r-project.org/",
+   "props": {
+    "micro_arch": "Skylake",
+    "host_os": "Ubuntu_24.04",
+    "cpu_type": "Intel"
    }
   },
   {
@@ -5281,6 +5353,18 @@
   },
   {
    "name": "Graphviz",
+   "version": "15.1.0-GCCcore-15.2.0-minimal",
+   "fullName": "Graphviz/15.1.0-GCCcore-15.2.0-minimal",
+   "description": "Graphviz is open source graph visualization software. Graph visualization is a way of representing structural information as diagrams of abstract graphs and networks. It has important applications in networking, bioinformatics, software engineering, database and web design, machine learning, and in visual interfaces for other technical domains.",
+   "url": "https://www.graphviz.org/",
+   "props": {
+    "micro_arch": "Skylake",
+    "host_os": "Ubuntu_24.04",
+    "cpu_type": "Intel"
+   }
+  },
+  {
+   "name": "Graphviz",
    "version": "8.1.0-GCCcore-12.3.0",
    "fullName": "Graphviz/8.1.0-GCCcore-12.3.0",
    "description": "Graphviz is open source graph visualization software. Graph visualization is a way of representing structural information as diagrams of abstract graphs and networks. It has important applications in networking, bioinformatics, software engineering, database and web design, machine learning, and in visual interfaces for other technical domains.",
@@ -5374,6 +5458,18 @@
    "description": "GROMACS is a versatile package to perform molecular dynamics, i.e. simulate the Newtonian equations of motion for systems with hundreds to millions of particles. This is a CPU only build, containing both MPI and threadMPI binaries for both single and double precision. It also contains the gmxapi extension for the single precision MPI build.",
    "url": "https://www.gromacs.org",
    "props": {}
+  },
+  {
+   "name": "gRPC",
+   "version": "1.83.0-GCCcore-15.2.0",
+   "fullName": "gRPC/1.83.0-GCCcore-15.2.0",
+   "description": "gRPC is a modern, open source, high-performance remote procedure call (RPC) framework that can run anywhere. gRPC enables client and server applications to communicate transparently, and simplifies the building of connected systems.",
+   "url": "https://grpc.io/",
+   "props": {
+    "micro_arch": "Skylake",
+    "host_os": "Ubuntu_24.04",
+    "cpu_type": "Intel"
+   }
   },
   {
    "name": "grpcio",
@@ -5470,6 +5566,18 @@
    "description": "GTK+ is the primary library used to construct user interfaces in GNOME. It provides all the user interface controls, or widgets, used in a common graphical application. Its object-oriented API allows you to construct user interfaces without dealing with the low-level details of drawing and device interaction.",
    "url": "https://developer.gnome.org/gtk3/stable/",
    "props": {}
+  },
+  {
+   "name": "GTK3",
+   "version": "3.24.52-GCCcore-15.2.0",
+   "fullName": "GTK3/3.24.52-GCCcore-15.2.0",
+   "description": "GTK+ is the primary library used to construct user interfaces in GNOME. It provides all the user interface controls, or widgets, used in a common graphical application. Its object-oriented API allows you to construct user interfaces without dealing with the low-level details of drawing and device interaction.",
+   "url": "https://developer.gnome.org/gtk3/stable/",
+   "props": {
+    "micro_arch": "Skylake",
+    "host_os": "Ubuntu_24.04",
+    "cpu_type": "Intel"
+   }
   },
   {
    "name": "GTK4",
@@ -5934,9 +6042,9 @@
    "description": "html5lib is a pure-python library for parsing HTML. It is designed to conform to the WHATWG HTML specification, as is implemented by all major web browsers.",
    "url": "https://github.com/html5lib/html5lib-python",
    "props": {
-    "cpu_type": "Intel",
+    "micro_arch": "Skylake",
     "host_os": "Ubuntu_24.04",
-    "micro_arch": "Skylake"
+    "cpu_type": "Intel"
    }
   },
   {
@@ -6186,6 +6294,18 @@
    "description": "igraph is a collection of network analysis tools with the emphasis on efficiency, portability and ease of use. igraph is open source and free. igraph can be programmed in R, Python and C/C++.",
    "url": "https://igraph.org",
    "props": {}
+  },
+  {
+   "name": "igraph",
+   "version": "1.0.1-foss-2026.1",
+   "fullName": "igraph/1.0.1-foss-2026.1",
+   "description": "igraph is a collection of network analysis tools with the emphasis on efficiency, portability and ease of use. igraph is open source and free. igraph can be programmed in R, Python and C/C++.",
+   "url": "https://igraph.org",
+   "props": {
+    "micro_arch": "Skylake",
+    "host_os": "Ubuntu_24.04",
+    "cpu_type": "Intel"
+   }
   },
   {
    "name": "imageio",
@@ -7138,9 +7258,9 @@
    "description": "",
    "url": "https://aomedia.googlesource.com/aom/",
    "props": {
-    "cpu_type": "Intel",
+    "micro_arch": "Skylake",
     "host_os": "Ubuntu_24.04",
-    "micro_arch": "Skylake"
+    "cpu_type": "Intel"
    }
   },
   {
@@ -7352,6 +7472,18 @@
    "props": {}
   },
   {
+   "name": "libepoxy",
+   "version": "1.5.10-GCCcore-15.2.0",
+   "fullName": "libepoxy/1.5.10-GCCcore-15.2.0",
+   "description": "Epoxy is a library for handling OpenGL function pointer management for you",
+   "url": "https://github.com/anholt/libepoxy",
+   "props": {
+    "micro_arch": "Skylake",
+    "host_os": "Ubuntu_24.04",
+    "cpu_type": "Intel"
+   }
+  },
+  {
    "name": "libevent",
    "version": "2.1.12-GCCcore-12.2.0",
    "fullName": "libevent/2.1.12-GCCcore-12.2.0",
@@ -7526,6 +7658,18 @@
    "description": "GD is an open source code library for the dynamic creation of images by programmers.",
    "url": "https://libgd.github.io",
    "props": {}
+  },
+  {
+   "name": "libgd",
+   "version": "2.3.3-GCCcore-15.2.0",
+   "fullName": "libgd/2.3.3-GCCcore-15.2.0",
+   "description": "GD is an open source code library for the dynamic creation of images by programmers.",
+   "url": "https://libgd.github.io",
+   "props": {
+    "micro_arch": "Skylake",
+    "host_os": "Ubuntu_24.04",
+    "cpu_type": "Intel"
+   }
   },
   {
    "name": "libgeotiff",
@@ -8078,9 +8222,9 @@
    "description": "libpng is the official PNG reference library",
    "url": "https://www.libpng.org/pub/png/libpng.html",
    "props": {
-    "cpu_type": "Intel",
+    "micro_arch": "Skylake",
     "host_os": "Ubuntu_24.04",
-    "micro_arch": "Skylake"
+    "cpu_type": "Intel"
    }
   },
   {
@@ -8186,9 +8330,9 @@
    "description": "Librsvg is a library to render SVG files using cairo.",
    "url": "https://wiki.gnome.org/Projects/LibRsvg",
    "props": {
-    "cpu_type": "Intel",
+    "micro_arch": "Skylake",
     "host_os": "Ubuntu_24.04",
-    "micro_arch": "Skylake"
+    "cpu_type": "Intel"
    }
   },
   {
@@ -8254,6 +8398,18 @@
    "description": "Sodium is a modern, easy-to-use software library for encryption, decryption, signatures, password hashing and more.",
    "url": "https://doc.libsodium.org/",
    "props": {}
+  },
+  {
+   "name": "libsodium",
+   "version": "1.0.22-GCCcore-15.2.0",
+   "fullName": "libsodium/1.0.22-GCCcore-15.2.0",
+   "description": "Sodium is a modern, easy-to-use software library for encryption, decryption, signatures, password hashing and more.",
+   "url": "https://doc.libsodium.org/",
+   "props": {
+    "micro_arch": "Skylake",
+    "host_os": "Ubuntu_24.04",
+    "cpu_type": "Intel"
+   }
   },
   {
    "name": "LibTIFF",
@@ -8526,9 +8682,9 @@
    "description": "VPx are open and royalty free video compression formats owned by Google.",
    "url": "http://www.webmproject.org",
    "props": {
-    "cpu_type": "Intel",
+    "micro_arch": "Skylake",
     "host_os": "Ubuntu_24.04",
-    "micro_arch": "Skylake"
+    "cpu_type": "Intel"
    }
   },
   {
@@ -9722,9 +9878,9 @@
    "description": "METIS is a set of serial programs for partitioning graphs, partitioning finite element meshes, and producing fill reducing orderings for sparse matrices. The algorithms implemented in METIS are based on the multilevel recursive-bisection, multilevel k-way, and multi-constraint partitioning schemes.",
    "url": "https://karypis.github.io/glaros/projects/gp.html",
    "props": {
-    "cpu_type": "Intel",
+    "micro_arch": "Skylake",
     "host_os": "Ubuntu_24.04",
-    "micro_arch": "Skylake"
+    "cpu_type": "Intel"
    }
   },
   {
@@ -9742,9 +9898,9 @@
    "description": "Miniforge is a free minimal installer for conda and Mamba specific to conda-forge.",
    "url": "https://github.com/conda-forge/miniforge",
    "props": {
-    "cpu_type": "Intel",
+    "micro_arch": "Skylake",
     "host_os": "Ubuntu_24.04",
-    "micro_arch": "Skylake"
+    "cpu_type": "Intel"
    }
   },
   {
@@ -9826,9 +9982,9 @@
    "description": "For now it's quit simple and get_path_info() method returns information about given path. It can be either a directory or a file path.",
    "url": "https://pypi.org/project/mpath/",
    "props": {
-    "cpu_type": "Intel",
+    "micro_arch": "Skylake",
     "host_os": "Ubuntu_24.04",
-    "micro_arch": "Skylake"
+    "cpu_type": "Intel"
    }
   },
   {
@@ -10054,9 +10210,9 @@
    "description": "A parallel sparse direct solver",
    "url": "https://mumps-solver.org",
    "props": {
-    "cpu_type": "Intel",
+    "micro_arch": "Skylake",
     "host_os": "Ubuntu_24.04",
-    "micro_arch": "Skylake"
+    "cpu_type": "Intel"
    }
   },
   {
@@ -10490,9 +10646,9 @@
    "description": "R implementation of the NicheNet method, to predict active ligand-target links between interacting cells",
    "url": "https://github.com/saeyslab/nichenetr",
    "props": {
-    "cpu_type": "Intel",
+    "micro_arch": "Skylake",
     "host_os": "Ubuntu_24.04",
-    "micro_arch": "Skylake"
+    "cpu_type": "Intel"
    }
   },
   {
@@ -10982,9 +11138,9 @@
    "description": "Open Source H.264 Codec",
    "url": "https://github.com/cisco/openh264",
    "props": {
-    "cpu_type": "Intel",
+    "micro_arch": "Skylake",
     "host_os": "Ubuntu_24.04",
-    "micro_arch": "Skylake"
+    "cpu_type": "Intel"
    }
   },
   {
@@ -11140,6 +11296,18 @@
    "props": {}
   },
   {
+   "name": "OpenPGM",
+   "version": "5.2.122-GCCcore-15.2.0",
+   "fullName": "OpenPGM/5.2.122-GCCcore-15.2.0",
+   "description": "OpenPGM is an open source implementation of the Pragmatic General Multicast (PGM) specification in RFC 3208 available at www.ietf.org. PGM is a reliable and scalable multicast protocol that enables receivers to detect loss, request retransmission of lost data, or notify an application of unrecoverable loss. PGM is a receiver-reliable protocol, which means the receiver is responsible for ensuring all data is received, absolving the sender of reception responsibility.",
+   "url": "https://code.google.com/p/openpgm/",
+   "props": {
+    "micro_arch": "Skylake",
+    "host_os": "Ubuntu_24.04",
+    "cpu_type": "Intel"
+   }
+  },
+  {
    "name": "openpyxl",
    "version": "3.1.2-GCCcore-12.3.0",
    "fullName": "openpyxl/3.1.2-GCCcore-12.3.0",
@@ -11234,9 +11402,9 @@
    "description": "Osi (Open Solver Interface) provides an abstract base class to a generic linear programming (LP) solver, along with derived classes for specific solvers. Many applications may be able to use the Osi to insulate themselves from a specific LP solver. That is, programs written to the OSI standard may be linked to any solver with an OSI interface and should produce correct results. The OSI has been significantly extended compared to its first incarnation. Currently, the OSI supports linear programming solvers and has rudimentary support for integer programming.",
    "url": "https://github.com/coin-or/Osi",
    "props": {
-    "cpu_type": "Intel",
+    "micro_arch": "Skylake",
     "host_os": "Ubuntu_24.04",
-    "micro_arch": "Skylake"
+    "cpu_type": "Intel"
    }
   },
   {
@@ -12056,6 +12224,18 @@
    "props": {}
   },
   {
+   "name": "poppler",
+   "version": "26.10.0-GCC-15.2.0",
+   "fullName": "poppler/26.10.0-GCC-15.2.0",
+   "description": "Poppler is a PDF rendering library",
+   "url": "https://poppler.freedesktop.org",
+   "props": {
+    "micro_arch": "Skylake",
+    "host_os": "Ubuntu_24.04",
+    "cpu_type": "Intel"
+   }
+  },
+  {
    "name": "Porechop",
    "version": "0.2.4-GCCcore-12.3.0",
    "fullName": "Porechop/0.2.4-GCCcore-12.3.0",
@@ -12182,6 +12362,18 @@
    "description": "Protocol Buffers (a.k.a., protobuf) are Google's language-neutral, platform-neutral, extensible mechanism for serializing structured data.",
    "url": "https://github.com/protocolbuffers/protobuf",
    "props": {}
+  },
+  {
+   "name": "protobuf",
+   "version": "35.0-GCCcore-15.2.0",
+   "fullName": "protobuf/35.0-GCCcore-15.2.0",
+   "description": "Protocol Buffers (a.k.a., protobuf) are Google's language-neutral, platform-neutral, extensible mechanism for serializing structured data.",
+   "url": "https://github.com/protocolbuffers/protobuf",
+   "props": {
+    "micro_arch": "Skylake",
+    "host_os": "Ubuntu_24.04",
+    "cpu_type": "Intel"
+   }
   },
   {
    "name": "protobuf-python",
@@ -13241,6 +13433,18 @@
   },
   {
    "name": "Qt6",
+   "version": "6.11.2-GCCcore-15.2.0",
+   "fullName": "Qt6/6.11.2-GCCcore-15.2.0",
+   "description": "Qt is a comprehensive cross-platform C++ application framework.",
+   "url": "https://qt.io/",
+   "props": {
+    "micro_arch": "Skylake",
+    "host_os": "Ubuntu_24.04",
+    "cpu_type": "Intel"
+   }
+  },
+  {
+   "name": "Qt6",
    "version": "6.6.3-GCCcore-13.2.0",
    "fullName": "Qt6/6.6.3-GCCcore-13.2.0",
    "description": "Qt is a comprehensive cross-platform C++ application framework.",
@@ -13374,9 +13578,9 @@
    "description": "Bioconductor provides tools for the analysis and coprehension of high-throughput genomic data.",
    "url": "https://bioconductor.org",
    "props": {
-    "cpu_type": "Intel",
+    "micro_arch": "Skylake",
     "host_os": "Ubuntu_24.04",
-    "micro_arch": "Skylake"
+    "cpu_type": "Intel"
    }
   },
   {
@@ -13410,9 +13614,9 @@
    "description": "Bundle of R packages from CRAN",
    "url": "https://www.r-project.org/",
    "props": {
-    "cpu_type": "Intel",
+    "micro_arch": "Skylake",
     "host_os": "Ubuntu_24.04",
-    "micro_arch": "Skylake"
+    "cpu_type": "Intel"
    }
   },
   {
@@ -14238,9 +14442,9 @@
    "description": "Software package and libraries for sequential and parallel graph partitioning, static mapping, and sparse matrix block ordering, and sequential mesh and hypergraph partitioning.",
    "url": "https://www.labri.fr/perso/pelegrin/scotch/",
    "props": {
-    "cpu_type": "Intel",
+    "micro_arch": "Skylake",
     "host_os": "Ubuntu_24.04",
-    "micro_arch": "Skylake"
+    "cpu_type": "Intel"
    }
   },
   {
@@ -14346,9 +14550,9 @@
    "description": "SDL: Simple DirectMedia Layer, a cross-platform multimedia library",
    "url": "https://www.libsdl.org/",
    "props": {
-    "cpu_type": "Intel",
+    "micro_arch": "Skylake",
     "host_os": "Ubuntu_24.04",
-    "micro_arch": "Skylake"
+    "cpu_type": "Intel"
    }
   },
   {
@@ -14936,17 +15140,17 @@
    "props": {}
   },
   {
-   "name": "SvABA",
+   "name": "svaba",
    "version": "1.3.0-GCC-14.2.0",
-   "fullName": "SvABA/1.3.0-GCC-14.2.0",
+   "fullName": "svaba/1.3.0-GCC-14.2.0",
    "description": "SvABA - Structural variation and indel analysis by assembly",
    "url": "https://github.com/walaj/svaba",
    "props": {}
   },
   {
-   "name": "svaba",
+   "name": "SvABA",
    "version": "1.3.0-GCC-14.2.0",
-   "fullName": "svaba/1.3.0-GCC-14.2.0",
+   "fullName": "SvABA/1.3.0-GCC-14.2.0",
    "description": "SvABA - Structural variation and indel analysis by assembly",
    "url": "https://github.com/walaj/svaba",
    "props": {}
@@ -14974,9 +15178,9 @@
    "description": "The Scalable Video Technology for AV1 (SVT-AV1 Encoder) is an AV1-compliant software encoder library. The work on the SVT-AV1 encoder targets the development of a production-quality AV1-encoder with performance levels applicable to a wide range of applications, from premium VOD to real-time and live encoding/transcoding.",
    "url": "https://gitlab.com/AOMediaCodec/SVT-AV1",
    "props": {
-    "cpu_type": "Intel",
+    "micro_arch": "Skylake",
     "host_os": "Ubuntu_24.04",
-    "micro_arch": "Skylake"
+    "cpu_type": "Intel"
    }
   },
   {
@@ -15042,9 +15246,9 @@
    "description": "SYMPHONY is an open-source solver for mixed-integer linear programs (MILPs) written in C.",
    "url": "https://github.com/coin-or/SYMPHONY/wiki",
    "props": {
-    "cpu_type": "Intel",
+    "micro_arch": "Skylake",
     "host_os": "Ubuntu_24.04",
-    "micro_arch": "Skylake"
+    "cpu_type": "Intel"
    }
   },
   {
@@ -15054,9 +15258,9 @@
    "description": "SYMPHONY is an open-source solver for mixed-integer linear programs (MILPs) written in C.",
    "url": "https://github.com/coin-or/SYMPHONY/wiki",
    "props": {
-    "cpu_type": "Intel",
+    "micro_arch": "Skylake",
     "host_os": "Ubuntu_24.04",
-    "micro_arch": "Skylake"
+    "cpu_type": "Intel"
    }
   },
   {
@@ -16154,9 +16358,9 @@
    "description": "Vulkan headers, ICDs, and tools",
    "url": "https://github.com/KhronosGroup",
    "props": {
-    "cpu_type": "Intel",
+    "micro_arch": "Skylake",
     "host_os": "Ubuntu_24.04",
-    "micro_arch": "Skylake"
+    "cpu_type": "Intel"
    }
   },
   {
@@ -16350,9 +16554,9 @@
    "description": "x264 is a free software library and application for encoding video streams into the H.264/MPEG-4 AVC compression format, and is released under the terms of the GNU GPL.",
    "url": "https://www.videolan.org/developers/x264.html",
    "props": {
-    "cpu_type": "Intel",
+    "micro_arch": "Skylake",
     "host_os": "Ubuntu_24.04",
-    "micro_arch": "Skylake"
+    "cpu_type": "Intel"
    }
   },
   {
@@ -16786,6 +16990,18 @@
    "description": "ZeroMQ looks like an embeddable networking library but acts like a concurrency framework. It gives you sockets that carry atomic messages across various transports like in-process, inter-process, TCP, and multicast. You can connect sockets N-to-N with patterns like fanout, pub-sub, task distribution, and request-reply. It's fast enough to be the fabric for clustered products. Its asynchronous I/O model gives you scalable multicore applications, built as asynchronous message-processing tasks. It has a score of language APIs and runs on most operating systems.",
    "url": "https://www.zeromq.org/",
    "props": {}
+  },
+  {
+   "name": "ZeroMQ",
+   "version": "4.3.5-GCCcore-15.2.0",
+   "fullName": "ZeroMQ/4.3.5-GCCcore-15.2.0",
+   "description": "ZeroMQ looks like an embeddable networking library but acts like a concurrency framework. It gives you sockets that carry atomic messages across various transports like in-process, inter-process, TCP, and multicast. You can connect sockets N-to-N with patterns like fanout, pub-sub, task distribution, and request-reply. It's fast enough to be the fabric for clustered products. Its asynchronous I/O model gives you scalable multicore applications, built as asynchronous message-processing tasks. It has a score of language APIs and runs on most operating systems.",
+   "url": "https://www.zeromq.org/",
+   "props": {
+    "micro_arch": "Skylake",
+    "host_os": "Ubuntu_24.04",
+    "cpu_type": "Intel"
+   }
   },
   {
    "name": "Zip",

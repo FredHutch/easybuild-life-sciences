@@ -41,7 +41,7 @@ dependencies = [
     ('protobuf', '35.0'),  # for RProtoBufLib
     ('fontconfig', '2.17.1'),
     ('freetype', '2.14.3'),
-    ('Java', '26', '', True),
+    ('Java', '21', '', SYSTEM),
 ]
 
 exts_default_options = {
@@ -156,7 +156,6 @@ exts_list = [
     ('sparklyr', '1.9.7'),
     ('REDCapR', '1.7.0'),
     ('pack', '0.1-2'),
-    ('zlibbioc', '1.52.0'),
     ('RaggedExperiment', '1.36.0'),
     ('rslurm', '0.6.2'),
     ('diamonds', '1.0-5'),
@@ -168,7 +167,9 @@ exts_list = [
     ('udunits2', '0.13.2.2'),
     ('aws.ec2metadata', '0.2.2'),
     ('descr', '1.1.9'),
-    ('RProtoBuf', '0.4.28'),
+    ('RProtoBuf', '0.4.28', {
+        'preinstallopts': "export ac_cv_prog_cxx_cxx11='' && ",
+    }),
     ('gage', '2.62.0'),
     ('amap', '0.8-20'),
     ('base64url', '1.4'),
@@ -180,7 +181,6 @@ exts_list = [
     ('ashr', '2.2-63'),
     ('GreyListChIP', '1.44.0'),
     ('DiffBind', '3.22.2'),
-    ('interactiveDisplayBase', '1.44.0'),
     ('msa', '1.44.1', {
     }),
     ('rvcheck', '0.2.1'),
@@ -204,14 +204,9 @@ exts_list = [
     ('tidyposterior', '1.1.0'),
     ('LymphoSeqDB', '0.99.2'),
     ('LymphoSeq', '1.40.0'),
-    ('polyester', '1.39.0'),
     ('chipseq', '1.62.0'),
     ('hopach', '2.72.0'),
-    ('rGADEM', '2.54.0'),
-    ('PICS', '2.50.0'),
-    ('Ringo', '1.66.0'),
     ('tilingArray', '1.90.0'),
-    ('TitanCNA', '1.44.0'),
     ('rbenchmark', '1.0.1'),
     ('pbs', '1.1'),
     ('RLRsim', '3.1-9'),
@@ -228,9 +223,10 @@ exts_list = [
     ('HSMMSingleCell', '1.32.0'),
     ('MatrixEQTL', '2.4'),
     ('curry', '0.1.1'),
-    ('refGenome', '1.7.7'),
+    ('refGenome', '1.7.7', {
+        'patches': ['refGenome-1.7.7_remove-PrtUtil.patch'],
+    }),
     ('faraway', '1.0.9'),
-    ('COMPASS', '1.49.0'),
     ('hypergate', '0.8.5'),
     ('diffusionMap', '1.2.0'),
     ('Rdsdp', '1.0.6'),
@@ -247,14 +243,13 @@ exts_list = [
     ('poisbinom', '1.0.2'),
     ('SNPassoc', '2.3.1'),
     ('MAST', '1.38.0'),
-    ('odbc', '1.7.2'),
+    # ('odbc', '1.7.2'),
     ('QUIC', '1.1.1'),
     ('RcppDate', '0.0.9'),
     ('RcppCCTZ', '0.2.14'),
     ('nanotime', '0.3.15'),
     ('europepmc', '0.4.3'),
     ('depmap', '1.26.0'),
-    ('MAGeCKFlute', '2.9.0'),
     ('forestplot', '3.2.0'),
     ('Gmisc', '3.4.0'),
     ('bezier', '1.1.2'),
@@ -296,13 +291,7 @@ exts_list = [
     ('easy.utils', '0.1.0'),
     ('hdf5r.Extra', '0.1.0'),
     ('HighFive', '3.3.0'),
-    ('RcppPlanc', '2.0.16', {
-       'source_urls': ['https://github.com/welch-lab/RcppPlanc/archive/'],
-       'sources': [{
-           'download_filename': '%s.tar.gz' % local_commit_RcppPlanc,
-           'filename': SOURCE_TAR_GZ,
-       }],
-    }),
+    ('RcppPlanc', '2.0.16'),
     ('paws.common', '0.9.0'),
     ('paws.analytics', '0.11.0'),
     ('paws.application.integration', '0.11.0'),
@@ -318,7 +307,7 @@ exts_list = [
     ('paws.security.identity', '0.11.0'),
     ('paws.storage', '0.11.0'),
     ('paws', '0.11.0'),
-    ('CaSpER', 'v2.0', {
+    ('CaSpER', '0.2.0', {
         'sources': [{
             'filename': SOURCE_TAR_GZ,
             'git_config': {
@@ -327,6 +316,7 @@ exts_list = [
                 'commit': '8aae116f2fa5cb55ac62259633b246b9d7b021b4',
             }
         }],
+        'installopts': ' --preclean',
     }),
 ]
 
