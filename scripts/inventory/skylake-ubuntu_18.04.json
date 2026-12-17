@@ -1,7 +1,7 @@
 {
  "arch": "skylake",
  "os": "ubuntu_18.04",
- "collected": "2026-12-09",
+ "collected": "2026-12-17",
  "modules": [
   {
    "name": "Abseil",
@@ -3666,6 +3666,18 @@
    "description": "Cell Ranger is a set of analysis pipelines that process Chromium single-cell RNA-seq output to align reads, generate gene-cell matrices and perform clustering and gene expression analysis.",
    "url": "https://support.10xgenomics.com/single-cell-gene-expression/software/pipelines/latest/what-is-cell-ranger",
    "props": {}
+  },
+  {
+   "name": "CellRanger",
+   "version": "11.0.0",
+   "fullName": "CellRanger/11.0.0",
+   "description": "Cell Ranger is a set of analysis pipelines for processing Chromium single cell data. It performs barcode processing and UMI counting to quantify gene expression (from 3', 5', and Flex assays), assembles V(D)J immune receptor sequences, and analyzes Feature Barcode data for applications such as cell surface protein analysis and sample multiplexing.",
+   "url": "https://www.10xgenomics.com/support/software/cell-ranger/latest",
+   "props": {
+    "micro_arch": "Skylake",
+    "host_os": "Ubuntu_18.04",
+    "cpu_type": "Intel"
+   }
   },
   {
    "name": "cellranger",
@@ -12530,9 +12542,9 @@
    "description": "igraph is a collection of network analysis tools with the emphasis on efficiency, portability and ease of use. igraph is open source and free. igraph can be programmed in R, Python and C/C++.",
    "url": "https://igraph.org",
    "props": {
-    "cpu_type": "Intel",
     "micro_arch": "Skylake",
-    "host_os": "Ubuntu_18.04"
+    "host_os": "Ubuntu_18.04",
+    "cpu_type": "Intel"
    }
   },
   {
@@ -26736,14 +26748,6 @@
    "props": {}
   },
   {
-   "name": "rstudio-server",
-   "version": "1.2.5033-foss-2019b",
-   "fullName": "rstudio-server/1.2.5033-foss-2019b",
-   "description": "RStudio is an integrated development environment (IDE) for the R programming language.",
-   "url": "https://github.com/rstudio/rstudio",
-   "props": {}
-  },
-  {
    "name": "RStudio-Server",
    "version": "1.4.1106-foss-2020b",
    "fullName": "RStudio-Server/1.4.1106-foss-2020b",
@@ -26787,14 +26791,6 @@
    "name": "RStudio-Server",
    "version": "2024.04.1+748-foss-2023b-Java-11-R-4.4.0",
    "fullName": "RStudio-Server/2024.04.1+748-foss-2023b-Java-11-R-4.4.0",
-   "description": "This is the RStudio Server version. RStudio is a set of integrated tools designed to help you be more productive with R. The server can be started with: rserver --server-daemonize=0 --www-port=8787 If you need a database config one can be created with: MYTMP=`mktemp -d` && echo -e \"provider=sqlite\\ndirectory=${MYTMP}/sqlite\" > \"${MYTMP}/db.conf\" and then used with: rserver ... --database-config-file=\"${MYTMP}/db.conf\"",
-   "url": "https://www.rstudio.com/",
-   "props": {}
-  },
-  {
-   "name": "RStudio-Server",
-   "version": "new",
-   "fullName": "RStudio-Server/new",
    "description": "This is the RStudio Server version. RStudio is a set of integrated tools designed to help you be more productive with R. The server can be started with: rserver --server-daemonize=0 --www-port=8787 If you need a database config one can be created with: MYTMP=`mktemp -d` && echo -e \"provider=sqlite\\ndirectory=${MYTMP}/sqlite\" > \"${MYTMP}/db.conf\" and then used with: rserver ... --database-config-file=\"${MYTMP}/db.conf\"",
    "url": "https://www.rstudio.com/",
    "props": {}
@@ -28875,6 +28871,14 @@
    "name": "sprocket",
    "version": "0.34.1",
    "fullName": "sprocket/0.34.1",
+   "description": "Sprocket is a bioinformatics workflow orchestration engine.",
+   "url": "",
+   "props": {}
+  },
+  {
+   "name": "sprocket",
+   "version": "0.35.0",
+   "fullName": "sprocket/0.35.0",
    "description": "Sprocket is a bioinformatics workflow orchestration engine.",
    "url": "",
    "props": {}
