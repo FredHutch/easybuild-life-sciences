@@ -341,10 +341,11 @@ def write_index(packages, slugs, platforms, today):
         fh.write('\n'.join(out) + '\n')
 
 
-def write_package(name, pkg, slug, platforms, today):
+def write_package(name, pkg, slug, platforms):
+    # No date in the page itself: it only changes when its own versions change,
+    # so a rebuild that adds one module touches only that package's page.
     versions = sorted(pkg['versions'], key=version_key, reverse=True)
-    out = [front_matter(name.replace('"', ''), f'{PERMALINK}software/{slug}/',
-                        f'created: {today}\n'), STYLE]
+    out = [front_matter(name.replace('"', ''), f'{PERMALINK}software/{slug}/'), STYLE]
     out.append('<p><a href="../../">← All software</a></p>')
     if pkg['url'] and pkg['url'] != 'none':
         out.append(f'<p>Homepage: <a href="{esc(pkg["url"])}">{esc(pkg["url"])}</a></p>')
@@ -358,6 +359,8 @@ def write_package(name, pkg, slug, platforms, today):
         out.append(f'<tr><td>{esc(ver)}</td><td><code>module load {esc(info["fullName"])}</code></td>'
                    f'<td><div class="sw-badges">{"".join(badge(p) for p in plats)}</div></td></tr>')
     out.append('</tbody></table>')
+    # Jekyll fills this in from the one shared date file written by cmd_build
+    out.append('<p class="sw-meta">Inventory updated {{ site.data.sw_inventory.updated }}</p>')
     with open(os.path.join(PKG_DIR, f'{slug}.html'), 'w') as fh:
         fh.write('\n'.join(out) + '\n')
 
@@ -377,8 +380,13 @@ def cmd_build(args):
     used = set()
     slugs = {name: slugify(name, used) for name in sorted(packages, key=str.lower)}
     for name, pkg in packages.items():
-        write_package(name, pkg, slugs[name], platforms, today)
+        write_package(name, pkg, slugs[name], platforms)
     write_index(packages, slugs, platforms, today)
+    # the single shared date, read by every package page as site.data.sw_inventory
+    data_dir = os.path.join(os.path.dirname(os.path.abspath(DOCS_DIR)), '_data')
+    os.makedirs(data_dir, exist_ok=True)
+    with open(os.path.join(data_dir, 'sw_inventory.yml'), 'w') as fh:
+        fh.write(f'updated: {today}\n')
     print(f'{len(files)} hosts, {len(packages)} packages -> {DOCS_DIR}')
 
 
