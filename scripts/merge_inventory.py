@@ -366,7 +366,6 @@ def write_package(name, pkg, slug, platforms):
                    f'<td><div class="sw-badges">{"".join(badge(p) for p in plats)}</div></td></tr>')
     out.append('</tbody></table>')
     # Jekyll fills this in from the one shared date file written by cmd_build
-    out.append('<p class="sw-meta">Inventory updated {{ site.data.sw_inventory.updated }}</p>')
     with open(os.path.join(PKG_DIR, f'{slug}.html'), 'w') as fh:
         fh.write('\n'.join(out) + '\n')
 
