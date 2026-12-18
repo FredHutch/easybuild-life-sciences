@@ -342,6 +342,7 @@ def write_index(packages, slugs, platforms, today):
 
 
 def write_package(name, pkg, slug, platforms):
+    """ write the LMOD package page One page per LMOD package name """
     # No date in the page itself: it only changes when its own versions change,
     # so a rebuild that adds one module touches only that package's page.
     versions = sorted(pkg['versions'], key=version_key, reverse=True)
@@ -351,12 +352,12 @@ def write_package(name, pkg, slug, platforms):
         out.append(f'<p>Homepage: <a href="{esc(pkg["url"])}">{esc(pkg["url"])}</a></p>')
     out.append(f'<p>{esc(pkg["description"])}</p>')
     out.append('<h2>Available versions</h2>')
-    out.append('<table class="sw-table"><thead><tr><th>Version</th><th>Load with</th>'
+    out.append('<table class="sw-table"><thead><tr><th>Version</th><th>Module Name</th>'
                '<th>Platforms</th></tr></thead><tbody>')
     for ver in versions:
         info = pkg['versions'][ver]
         plats = sorted((platforms[k] for k in info['platforms']), key=plat_sort_key)
-        out.append(f'<tr><td>{esc(ver)}</td><td><code>module load {esc(info["fullName"])}</code></td>'
+        out.append(f'<tr><td>{esc(ver)}</td><td><code>{esc(info["fullName"])}</code></td>'
                    f'<td><div class="sw-badges">{"".join(badge(p) for p in plats)}</div></td></tr>')
     out.append('</tbody></table>')
     # Jekyll fills this in from the one shared date file written by cmd_build
@@ -399,7 +400,7 @@ def main():
     p.add_argument('os', help='OS id and version, e.g. ubuntu_24.04')
     p.add_argument('spider_json', nargs='?', default='-', help='spider-json file (default stdin)')
     p.set_defaults(func=cmd_collect)
-    p = sub.add_parser('build', help='merge all hosts and write the HTML pages')
+    p = sub.add_parser('build', help='[default] merge all hosts and write the HTML pages')
     p.add_argument('--inventory-dir', default=INVENTORY_DIR)
     p.add_argument('--docs-dir', default=DOCS_DIR, help='output dir (default docs/sw_inventory)')
     p.set_defaults(func=cmd_build)
