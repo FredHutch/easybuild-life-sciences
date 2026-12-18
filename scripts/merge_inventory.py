@@ -25,6 +25,7 @@ Usage:
 import argparse
 import datetime
 import glob
+import hashlib
 import html
 import json
 import os
@@ -221,8 +222,8 @@ def badge(plat, extra=''):
             f'{esc(plat["arch_name"])}<small>{esc(plat["os"])}</small></span>')
 
 
-STYLE = """
-<style>
+# Shared by every inventory page; written once to sw_inventory.css by cmd_build.
+CSS = """
 :root{--navy:#1B365D;--bright-blue:#00ABC8;--vivid-yellow:#FFB500;--warm-purple:#AA4AC4;
 --light-grey:#F4F4F4;--teal:#0A799A;--dark-navy:#112345;}
 .sw-toolbar{display:flex;flex-wrap:wrap;gap:.5em;align-items:center;margin:1em 0}
@@ -260,8 +261,12 @@ STYLE = """
 .sw-table code{white-space:nowrap}
 .sw-table .sw-badge{font-size:1.1em}
 .sw-table .sw-badge small{font-size:.85em}
-</style>
 """
+CSS_FILE = 'sw_inventory.css'
+# ?v= changes only when CSS does, so browsers refetch it after a style change
+CSS_VERSION = hashlib.sha1(CSS.encode()).hexdigest()[:8]
+STYLE = ('<link rel="stylesheet" href="{{ \'' + PERMALINK + CSS_FILE + '\' | relative_url }}'
+         f'?v={CSS_VERSION}">')
 
 FILTER_JS = """
 <script>
@@ -383,6 +388,8 @@ def cmd_build(args):
     for name, pkg in packages.items():
         write_package(name, pkg, slugs[name], platforms)
     write_index(packages, slugs, platforms, today)
+    with open(os.path.join(DOCS_DIR, CSS_FILE), 'w') as fh:
+        fh.write(CSS.lstrip())
     # the single shared date, read by every package page as site.data.sw_inventory
     data_dir = os.path.join(os.path.dirname(os.path.abspath(DOCS_DIR)), '_data')
     os.makedirs(data_dir, exist_ok=True)
