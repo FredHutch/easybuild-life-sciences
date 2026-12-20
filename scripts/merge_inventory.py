@@ -37,12 +37,16 @@ __author__ = "John Dey"
 __date__ = "Dec 2026"
 __version__ = "2.0.0"
 
+PERMALINK = '/sw_inventory/'
 SCRIPTS_DIR = os.path.dirname(os.path.abspath(__file__))
 BASE_DIR = os.path.dirname(SCRIPTS_DIR)
 INVENTORY_DIR = os.path.join(SCRIPTS_DIR, 'inventory')
 DOCS_DIR = os.path.join(BASE_DIR, 'docs', 'sw_inventory')
+CSS_FILE = "sw_inventory.css"
+CSS_PATH = os.path.join(DOCS_DIR, CSS_FILE)
+CSS_LINK = os.path.join(PERMALINK, CSS_FILE)
+FILTER_JS = os.path.join(DOCS_DIR, 'sw_filter.js')
 PKG_DIR = os.path.join(DOCS_DIR, 'software')
-PERMALINK = '/sw_inventory/'
 
 # Legacy host/cluster labels -> micro-architecture. Add entries here when a
 # host label is not itself an architecture name.
@@ -217,84 +221,22 @@ def plat_sort_key(plat):
     return (plat['vendor'], plat['arch_name'], plat['os'])
 
 
+
 def badge(plat, extra=''):
     return (f'<span class="sw-badge sw-{plat["vendor"].lower()}"{extra}>'
             f'{esc(plat["arch_name"])}<small>{esc(plat["os"])}</small></span>')
 
 
-# Shared by every inventory page; written once to sw_inventory.css by cmd_build.
-CSS = """
-:root{--navy:#1B365D;--bright-blue:#00ABC8;--vivid-yellow:#FFB500;--warm-purple:#AA4AC4;
---light-grey:#F4F4F4;--teal:#0A799A;--dark-navy:#112345;}
-.sw-toolbar{display:flex;flex-wrap:wrap;gap:.5em;align-items:center;margin:1em 0}
-.sw-toolbar input{flex:1 1 16em;padding:.5em .7em;border:1px solid var(--teal);border-radius:4px;font-size:.9em}
-.sw-toolbar input:focus{outline:3px solid var(--vivid-yellow);outline-offset:1px}
-.sw-chips{display:flex;flex-wrap:wrap;gap:.4em;margin-bottom:1em}
-.sw-chip{cursor:pointer;border:1px solid var(--navy);background:#fff;color:var(--navy);
-  border-radius:999px;padding:.2em .8em;font-size:.75em}
-.sw-chip:hover{border-color:var(--teal);color:var(--teal)}
-.sw-chip[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
-.sw-chip:focus-visible{outline:3px solid var(--vivid-yellow);outline-offset:1px}
-.sw-count{font-size:.8em;color:var(--navy);margin:.5em 0 1em}
-.sw-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1em}
-@media (max-width:700px){.sw-grid{grid-template-columns:1fr}}
-.sw-card{border:1px solid #d5dbe3;border-top:4px solid var(--bright-blue);border-radius:6px;
-  padding:.9em 1em;background:var(--light-grey);box-shadow:0 1px 2px rgba(17,35,69,.08);
-  display:flex;flex-direction:column;gap:.4em;min-width:0}
-.sw-card:hover{border-top-color:var(--teal);box-shadow:0 2px 8px rgba(17,35,69,.15)}
-.sw-card[hidden]{display:none}
-.sw-card h3{margin:0;font-size:1.05em}
-.sw-card h3 a{color:var(--navy)}
-.sw-card .sw-more{float:right;font-size:.7em;font-weight:normal;color:var(--teal)}
-.sw-card p{margin:0;font-size:.8em;line-height:1.45;color:var(--dark-navy)}
-.sw-url{font-size:.72em;word-break:break-all;color:var(--teal)}
-.sw-meta{font-size:.72em;color:var(--navy)}
-.sw-badges{display:flex;flex-wrap:wrap;gap:.3em}
-.sw-badge{display:inline-flex;gap:.35em;align-items:baseline;font-size:.68em;font-weight:600;
-  padding:.15em .55em;border-radius:3px;color:#fff;background:var(--teal);white-space:nowrap}
-.sw-badge small{font-weight:400;opacity:.85}
-.sw-amd{background:var(--warm-purple)}
-.sw-intel{background:var(--navy)}
-.sw-arm{background:var(--bright-blue);color:var(--dark-navy)}
-.sw-table th{border-bottom:2px solid var(--navy);color:var(--navy)}
-.sw-table td,.sw-table th{font-size:.8em;vertical-align:top}
-.sw-table code{white-space:nowrap}
-.sw-table .sw-badge{font-size:1.1em}
-.sw-table .sw-badge small{font-size:.85em}
-"""
-CSS_FILE = 'sw_inventory.css'
+def css_version(filename: str) -> str:
+    """Return the first 8 hex characters of the file's SHA-1 digest."""
+    with open(filename, "rb") as css_file:
+        return hashlib.sha1(css_file.read()).hexdigest()[:8]
+
+
+CSS_VERSION = css_version(CSS_PATH)
+
 # ?v= changes only when CSS does, so browsers refetch it after a style change
-CSS_VERSION = hashlib.sha1(CSS.encode()).hexdigest()[:8]
-STYLE = ('<link rel="stylesheet" href="{{ \'' + PERMALINK + CSS_FILE + '\' | relative_url }}'
-         f'?v={CSS_VERSION}">')
-
-FILTER_JS = """
-<script>
-(function(){
-  var q=document.getElementById('sw-q'), cards=[].slice.call(document.querySelectorAll('.sw-card')),
-      chips=[].slice.call(document.querySelectorAll('.sw-chip')), count=document.getElementById('sw-count');
-  var params=new URLSearchParams(location.search);
-  if(params.get('q')) q.value=params.get('q');
-  var want=(params.get('arch')||'').toLowerCase().split(',').filter(Boolean);
-  chips.forEach(function(c){ if(want.indexOf(c.dataset.arch)>=0) c.setAttribute('aria-pressed','true');
-    c.addEventListener('click',function(){
-      c.setAttribute('aria-pressed', c.getAttribute('aria-pressed')==='true'?'false':'true'); apply(); });});
-  q.addEventListener('input',apply);
-  function apply(){
-    var text=q.value.trim().toLowerCase(),
-        on=chips.filter(function(c){return c.getAttribute('aria-pressed')==='true';})
-                .map(function(c){return c.dataset.arch;}), n=0;
-    cards.forEach(function(card){
-      var ok=(!text||card.dataset.search.indexOf(text)>=0) &&
-             on.every(function(a){return card.dataset.arch.split(' ').indexOf(a)>=0;});
-      card.hidden=!ok; if(ok) n++; });
-    count.textContent=n+' of '+cards.length+' packages shown';
-  }
-  apply();
-})();
-</script>
-"""
-
+STYLE = f'<link rel="stylesheet" href="{{ \'' + CSS_LINK + '\' | relative_url }} ?v={CSS_VERSION}">'
 
 def front_matter(title, permalink, extra=''):
     return ('---\n'
@@ -341,7 +283,7 @@ def write_index(packages, slugs, platforms, today):
         out.append('<div class="sw-badges">' + ''.join(badge(p) for p in plats) + '</div></div>')
 
     out.append('</div>')
-    out.append(FILTER_JS)
+    out.append('<script src="sw_filter.js" defer></script>')
     with open(os.path.join(DOCS_DIR, 'index.html'), 'w') as fh:
         fh.write('\n'.join(out) + '\n')
 
@@ -387,8 +329,6 @@ def cmd_build(args):
     for name, pkg in packages.items():
         write_package(name, pkg, slugs[name], platforms)
     write_index(packages, slugs, platforms, today)
-    with open(os.path.join(DOCS_DIR, CSS_FILE), 'w') as fh:
-        fh.write(CSS.lstrip())
     # the single shared date, read by every package page as site.data.sw_inventory
     data_dir = os.path.join(os.path.dirname(os.path.abspath(DOCS_DIR)), '_data')
     os.makedirs(data_dir, exist_ok=True)
