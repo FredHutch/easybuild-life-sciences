@@ -32,6 +32,7 @@ import os
 import re
 import shutil
 import sys
+import textwrap
 
 __author__ = "John Dey"
 __date__ = "Dec 2026"
@@ -79,11 +80,25 @@ OS_NAMES = {'ubuntu': 'Ubuntu', 'rocky': 'Rocky', 'rhel': 'RHEL', 'centos': 'Cen
 # --------------------------------------------------------------------------
 
 def clean_text(text):
-    """Remove control characters and collapse white space."""
+    """Remove control characters but keep the line breaks and indentation of the
+    easyconfig description; trailing spaces and runs of blank lines are trimmed."""
     if isinstance(text, bytes):
         text = text.decode(errors='replace')
-    text = re.sub(r'[\x00-\x1F\x7F]', ' ', text or '')
-    return re.sub(r'\s+', ' ', text).strip()
+    text = (text or '').replace('\r\n', '\n').replace('\r', '\n').expandtabs(4)
+    text = re.sub(r'[\x00-\x09\x0B-\x1F\x7F]', ' ', text)
+    lines = [line.rstrip() for line in textwrap.dedent(text).split('\n')]
+    return re.sub(r'\n{3,}', '\n\n', '\n'.join(lines)).strip('\n')
+
+
+def one_line(text):
+    """Collapse all white space, for search text and other single-line uses."""
+    return re.sub(r'\s+', ' ', text or '').strip()
+
+
+def card_text(text):
+    """Card version of a description: line breaks kept, blank lines and indentation dropped."""
+    return '\n'.join(re.sub(r'[ \t]+', ' ', line).strip()
+                     for line in (text or '').split('\n') if line.strip())
 
 
 def slim_spider(spider):
@@ -213,7 +228,7 @@ def slugify(name, used):
 def short_description(text, limit=280):
     if len(text) <= limit:
         return text
-    cut = text[:limit].rsplit(' ', 1)[0]
+    cut = re.split(r'\s(?=\S*$)', text[:limit])[0]
     return cut + '…'
 
 
@@ -236,7 +251,8 @@ def css_version(filename: str) -> str:
 CSS_VERSION = css_version(CSS_PATH)
 
 # ?v= changes only when CSS does, so browsers refetch it after a style change
-STYLE = f'<link rel="stylesheet" href="{{ \'' + CSS_LINK + '\' | relative_url }} ?v={CSS_VERSION}">'
+STYLE = ('<link rel="stylesheet" href="{{ \'' + CSS_LINK + '\' | relative_url }}'
+         f'?v={CSS_VERSION}">')
 
 def front_matter(title, permalink, extra=''):
     return ('---\n'
@@ -271,13 +287,13 @@ def write_index(packages, slugs, platforms, today):
         plat_keys = set().union(*(v['platforms'] for v in pkg['versions'].values()))
         plats = sorted((platforms[k] for k in plat_keys), key=plat_sort_key)
         arch_tags = ' '.join(sorted({p['arch'] for p in plats}))
-        search = esc(f'{name} {pkg["description"]}'.lower())
+        search = esc(one_line(f'{name} {pkg["description"]}').lower())
         out.append(f'<div class="sw-card" data-arch="{esc(arch_tags)}" data-search="{search}">')
         out.append(f'<h3><a href="software/{slugs[name]}/">{esc(name)}</a>'
                    f'<a class="sw-more" href="software/{slugs[name]}/">(more details)</a></h3>')
         if pkg['url'] and pkg['url'] != 'none':
             out.append(f'<a class="sw-url" href="{esc(pkg["url"])}">{esc(pkg["url"])}</a>')
-        out.append(f'<p>{esc(short_description(pkg["description"]))}</p>')
+        out.append(f'<p>{esc(short_description(card_text(pkg["description"])))}</p>')
         out.append(f'<div class="sw-meta">Latest: <code>{esc(versions[0])}</code> · '
                    f'{len(versions)} version{"s" if len(versions) != 1 else ""}</div>')
         out.append('<div class="sw-badges">' + ''.join(badge(p) for p in plats) + '</div></div>')
@@ -297,7 +313,7 @@ def write_package(name, pkg, slug, platforms):
     out.append('<p><a href="../../">← All software</a></p>')
     if pkg['url'] and pkg['url'] != 'none':
         out.append(f'<p>Homepage: <a href="{esc(pkg["url"])}">{esc(pkg["url"])}</a></p>')
-    out.append(f'<p>{esc(pkg["description"])}</p>')
+    out.append(f'<p class="sw-desc">{esc(pkg["description"])}</p>')
     out.append('<h2>Available versions</h2>')
     out.append('<table class="sw-table"><thead><tr><th>Version</th><th>Module Name</th>'
                '<th>Platforms</th></tr></thead><tbody>')

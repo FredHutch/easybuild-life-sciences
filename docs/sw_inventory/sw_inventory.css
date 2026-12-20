@@ -20,7 +20,8 @@
 .sw-card h3{margin:0;font-size:1.05em}
 .sw-card h3 a{color:var(--navy)}
 .sw-card .sw-more{float:right;font-size:.7em;font-weight:normal;color:var(--teal)}
-.sw-card p{margin:0;font-size:.8em;line-height:1.45;color:var(--dark-navy)}
+.sw-card p{margin:0;font-size:.8em;line-height:1.45;color:var(--dark-navy);white-space:pre-line}
+.sw-desc{white-space:pre-wrap;overflow-wrap:anywhere}
 .sw-url{font-size:.72em;word-break:break-all;color:var(--teal)}
 .sw-meta{font-size:.72em;color:var(--navy)}
 .sw-badges{display:flex;flex-wrap:wrap;gap:.3em}
