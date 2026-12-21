@@ -90,6 +90,35 @@ def clean_text(text):
     return re.sub(r'\n{3,}', '\n\n', '\n'.join(lines)).strip('\n')
 
 
+BULLET = re.compile(r'[-*•] ')
+
+
+def reflow(text):
+    """Turn hard-wrapped easyconfig text back into paragraphs.
+
+    Descriptions are wrapped at ~100 characters, the following lines often
+    indented by one space (or two, or none). That shared indent is removed;
+    then a line indented by at most one space continues the paragraph above
+    it, while blank lines, bullets ("- item") and lines indented two or more
+    spaces (commands) keep their own line.
+    """
+    def is_prose(line):
+        return bool(line.strip()) and len(line) - len(line.lstrip(' ')) <= 1
+
+    lines = (text or '').split('\n')
+    rest = [line for line in lines[1:] if line.strip()]
+    hang = min((len(line) - len(line.lstrip(' ')) for line in rest), default=0)
+    lines = lines[:1] + [line[hang:] for line in lines[1:]]
+    out = []
+    for line in lines:
+        if (out and is_prose(out[-1]) and is_prose(line)
+                and not BULLET.match(line.lstrip(' '))):
+            out[-1] = f'{out[-1]} {line.strip()}'
+        else:
+            out.append(line)
+    return '\n'.join(out)
+
+
 def one_line(text):
     """Collapse all white space, for search text and other single-line uses."""
     return re.sub(r'\s+', ' ', text or '').strip()
@@ -206,7 +235,7 @@ def merge(files):
             # keep url/description of the newest version that has one
             newest = max(pkg['versions'], key=version_key)
             if mod['version'] == newest or not pkg['description']:
-                pkg['description'] = mod['description'] or pkg['description']
+                pkg['description'] = reflow(mod['description']) or pkg['description']
                 pkg['url'] = mod['url'] or pkg['url']
     return packages, platforms
 
