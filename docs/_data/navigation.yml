@@ -39,9 +39,3 @@ docs:
         url: /toolchains/
       - title: "About"
         url: /about/
-  - title: "SciComp Managed Systems"
-    children:
-      - title: "AMD Zen3"
-        url: /zen3/
-      - title: "Intel broadwell"
-        url: /broadwell/
