@@ -8,3 +8,4 @@ scripts/list.txt
 
 # per-host module inventories used by scripts/merge_inventory.py
 scripts/.env
+scripts/inventory/
