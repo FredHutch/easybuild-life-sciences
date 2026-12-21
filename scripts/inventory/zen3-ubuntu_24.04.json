@@ -1,13 +1,13 @@
 {
  "arch": "zen3",
  "os": "ubuntu_24.04",
- "collected": "2026-12-09",
+ "collected": "2026-12-20",
  "modules": [
   {
    "name": "Armadillo",
    "version": "14.0.3-foss-2024a",
    "fullName": "Armadillo/14.0.3-foss-2024a",
-   "description": "Armadillo is an open-source C++ linear algebra library (matrix maths) aiming towards a good balance between speed and ease of use. Integer, floating point and complex numbers are supported, as well as a subset of trigonometric and statistics functions.",
+   "description": "Armadillo is an open-source C++ linear algebra library (matrix maths) aiming towards\n a good balance between speed and ease of use. Integer, floating point and complex numbers are supported,\n as well as a subset of trigonometric and statistics functions.",
    "url": "https://arma.sourceforge.net/",
    "props": {}
   },
@@ -23,7 +23,7 @@
    "name": "Autoconf",
    "version": "2.72-GCCcore-13.3.0",
    "fullName": "Autoconf/2.72-GCCcore-13.3.0",
-   "description": "Autoconf is an extensible package of M4 macros that produce shell scripts to automatically configure software source code packages. These scripts can adapt the packages to many kinds of UNIX-like systems without manual user intervention. Autoconf creates a configuration script for a package from a template file that lists the operating system features that the package can use, in the form of M4 macro calls.",
+   "description": "Autoconf is an extensible package of M4 macros that produce shell scripts\n to automatically configure software source code packages. These scripts can\n adapt the packages to many kinds of UNIX-like systems without manual user\n intervention. Autoconf creates a configuration script for a package from a\n template file that lists the operating system features that the package can\n use, in the form of M4 macro calls.",
    "url": "https://www.gnu.org/software/autoconf/",
    "props": {}
   },
@@ -39,7 +39,7 @@
    "name": "Autotools",
    "version": "20231222-GCCcore-13.3.0",
    "fullName": "Autotools/20231222-GCCcore-13.3.0",
-   "description": "This bundle collect the standard GNU build tools: Autoconf, Automake and libtool",
+   "description": "This bundle collect the standard GNU build tools: Autoconf, Automake\n and libtool",
    "url": "https://autotools.io",
    "props": {}
   },
@@ -71,7 +71,7 @@
    "name": "Bison",
    "version": "3.8.2",
    "fullName": "Bison/3.8.2",
-   "description": "Bison is a general-purpose parser generator that converts an annotated context-free grammar into a deterministic LR or generalized LR (GLR) parser employing LALR(1) parser tables.",
+   "description": "Bison is a general-purpose parser generator that converts an annotated\n context-free grammar into a deterministic LR or generalized LR (GLR) parser\n employing LALR(1) parser tables.",
    "url": "https://www.gnu.org/software/bison",
    "props": {}
   },
@@ -79,7 +79,7 @@
    "name": "Bison",
    "version": "3.8.2-GCCcore-13.3.0",
    "fullName": "Bison/3.8.2-GCCcore-13.3.0",
-   "description": "Bison is a general-purpose parser generator that converts an annotated context-free grammar into a deterministic LR or generalized LR (GLR) parser employing LALR(1) parser tables.",
+   "description": "Bison is a general-purpose parser generator that converts an annotated context-free grammar\n into a deterministic LR or generalized LR (GLR) parser employing LALR(1) parser tables.",
    "url": "https://www.gnu.org/software/bison",
    "props": {}
   },
@@ -87,7 +87,7 @@
    "name": "BLIS",
    "version": "1.0-GCC-13.3.0",
    "fullName": "BLIS/1.0-GCC-13.3.0",
-   "description": "BLIS is a portable software framework for instantiating high-performance BLAS-like dense linear algebra libraries.",
+   "description": "BLIS is a portable software framework for instantiating high-performance\nBLAS-like dense linear algebra libraries.",
    "url": "https://github.com/flame/blis/",
    "props": {}
   },
@@ -103,7 +103,7 @@
    "name": "Brotli",
    "version": "1.1.0-GCCcore-13.3.0",
    "fullName": "Brotli/1.1.0-GCCcore-13.3.0",
-   "description": "Brotli is a generic-purpose lossless compression algorithm that compresses data using a combination of a modern variant of the LZ77 algorithm, Huffman coding and 2nd order context modeling, with a compression ratio comparable to the best currently available general-purpose compression methods. It is similar in speed with deflate but offers more dense compression. The specification of the Brotli Compressed Data Format is defined in RFC 7932.",
+   "description": "Brotli is a generic-purpose lossless compression algorithm that compresses data using a combination\n of a modern variant of the LZ77 algorithm, Huffman coding and 2nd order context modeling, with a compression ratio\n comparable to the best currently available general-purpose compression methods. It is similar in speed with deflate\n but offers more dense compression.\nThe specification of the Brotli Compressed Data Format is defined in RFC 7932.",
    "url": "https://github.com/google/brotli",
    "props": {}
   },
@@ -119,7 +119,7 @@
    "name": "bzip2",
    "version": "1.0.8-GCCcore-13.3.0",
    "fullName": "bzip2/1.0.8-GCCcore-13.3.0",
-   "description": "bzip2 is a freely available, patent free, high-quality data compressor. It typically compresses files to within 10% to 15% of the best available techniques (the PPM family of statistical compressors), whilst being around twice as fast at compression and six times faster at decompression.",
+   "description": "bzip2 is a freely available, patent free, high-quality data compressor. It\n typically compresses files to within 10% to 15% of the best available\n techniques (the PPM family of statistical compressors), whilst being around\n twice as fast at compression and six times faster at decompression.",
    "url": "https://sourceware.org/bzip2",
    "props": {}
   },
@@ -127,7 +127,7 @@
    "name": "cairo",
    "version": "1.18.0-GCCcore-13.3.0",
    "fullName": "cairo/1.18.0-GCCcore-13.3.0",
-   "description": "Cairo is a 2D graphics library with support for multiple output devices. Currently supported output targets include the X Window System (via both Xlib and XCB), Quartz, Win32, image buffers, PostScript, PDF, and SVG file output. Experimental backends include OpenGL, BeOS, OS/2, and DirectFB",
+   "description": "Cairo is a 2D graphics library with support for multiple output devices.\n Currently supported output targets include the X Window System (via both Xlib and XCB), Quartz, Win32, image buffers,\n PostScript, PDF, and SVG file output. Experimental backends include OpenGL, BeOS, OS/2, and DirectFB",
    "url": "https://cairographics.org",
    "props": {}
   },
@@ -135,7 +135,7 @@
    "name": "Catch2",
    "version": "2.13.10-GCCcore-13.3.0",
    "fullName": "Catch2/2.13.10-GCCcore-13.3.0",
-   "description": "A modern, C++-native, header-only, test framework for unit-tests, TDD and BDD - using C++11, C++14, C++17 and later",
+   "description": "A modern, C++-native, header-only,\n test framework for unit-tests, TDD and BDD\n - using C++11, C++14, C++17 and later",
    "url": "https://github.com/catchorg/Catch2",
    "props": {}
   },
@@ -143,7 +143,7 @@
    "name": "cffi",
    "version": "1.16.0-GCCcore-13.3.0",
    "fullName": "cffi/1.16.0-GCCcore-13.3.0",
-   "description": "C Foreign Function Interface for Python. Interact with almost any C code from Python, based on C-like declarations that you can often copy-paste from header files or documentation.",
+   "description": "C Foreign Function Interface for Python. Interact with almost any C code from\nPython, based on C-like declarations that you can often copy-paste from header\nfiles or documentation.",
    "url": "https://cffi.readthedocs.io/en/latest/",
    "props": {}
   },
@@ -151,7 +151,7 @@
    "name": "CFITSIO",
    "version": "4.4.1-GCCcore-13.3.0",
    "fullName": "CFITSIO/4.4.1-GCCcore-13.3.0",
-   "description": "CFITSIO is a library of C and Fortran subroutines for reading and writing data files in FITS (Flexible Image Transport System) data format.",
+   "description": "CFITSIO is a library of C and Fortran subroutines for reading and writing data files in\nFITS (Flexible Image Transport System) data format.",
    "url": "https://heasarc.gsfc.nasa.gov/fitsio/",
    "props": {}
   },
@@ -159,7 +159,7 @@
    "name": "CMake",
    "version": "3.29.3-GCCcore-13.3.0",
    "fullName": "CMake/3.29.3-GCCcore-13.3.0",
-   "description": "CMake, the cross-platform, open-source build system. CMake is a family of tools designed to build, test and package software.",
+   "description": "CMake, the cross-platform, open-source build system.  CMake is a family of\n tools designed to build, test and package software.",
    "url": "https://www.cmake.org",
    "props": {}
   },
@@ -175,7 +175,7 @@
    "name": "cURL",
    "version": "8.7.1-GCCcore-13.3.0",
    "fullName": "cURL/8.7.1-GCCcore-13.3.0",
-   "description": "libcurl is a free and easy-to-use client-side URL transfer library, supporting DICT, FILE, FTP, FTPS, Gopher, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, POP3, POP3S, RTMP, RTSP, SCP, SFTP, SMTP, SMTPS, Telnet and TFTP. libcurl supports SSL certificates, HTTP POST, HTTP PUT, FTP uploading, HTTP form based upload, proxies, cookies, user+password authentication (Basic, Digest, NTLM, Negotiate, Kerberos), file transfer resume, http proxy tunneling and more.",
+   "description": "libcurl is a free and easy-to-use client-side URL transfer library,\n supporting DICT, FILE, FTP, FTPS, Gopher, HTTP, HTTPS, IMAP, IMAPS, LDAP,\n LDAPS, POP3, POP3S, RTMP, RTSP, SCP, SFTP, SMTP, SMTPS, Telnet and TFTP.\n libcurl supports SSL certificates, HTTP POST, HTTP PUT, FTP uploading, HTTP\n form based upload, proxies, cookies, user+password authentication (Basic,\n Digest, NTLM, Negotiate, Kerberos), file transfer resume, http proxy tunneling\n and more.",
    "url": "https://curl.haxx.se",
    "props": {}
   },
@@ -183,7 +183,7 @@
    "name": "Cython",
    "version": "3.0.10-GCCcore-13.3.0",
    "fullName": "Cython/3.0.10-GCCcore-13.3.0",
-   "description": "Cython is an optimising static compiler for both the Python programming language and the extended Cython programming language (based on Pyrex).",
+   "description": "Cython is an optimising static compiler for both the Python programming\nlanguage and the extended Cython programming language (based on Pyrex).",
    "url": "https://cython.org/",
    "props": {}
   },
@@ -191,7 +191,7 @@
    "name": "Doxygen",
    "version": "1.11.0-GCCcore-13.3.0",
    "fullName": "Doxygen/1.11.0-GCCcore-13.3.0",
-   "description": "Doxygen is a documentation system for C++, C, Java, Objective-C, Python, IDL (Corba and Microsoft flavors), Fortran, VHDL, PHP, C#, and to some extent D.",
+   "description": "Doxygen is a documentation system for C++, C, Java, Objective-C, Python,\n IDL (Corba and Microsoft flavors), Fortran, VHDL, PHP, C#, and to some\n extent D.",
    "url": "https://www.doxygen.org",
    "props": {}
   },
@@ -199,7 +199,7 @@
    "name": "Eigen",
    "version": "3.4.0-GCCcore-13.3.0",
    "fullName": "Eigen/3.4.0-GCCcore-13.3.0",
-   "description": "Eigen is a C++ template library for linear algebra: matrices, vectors, numerical solvers, and related algorithms.",
+   "description": "Eigen is a C++ template library for linear algebra: matrices, vectors, numerical solvers,\n and related algorithms.",
    "url": "https://eigen.tuxfamily.org",
    "props": {}
   },
@@ -207,7 +207,7 @@
    "name": "expat",
    "version": "2.6.2-GCCcore-13.3.0",
    "fullName": "expat/2.6.2-GCCcore-13.3.0",
-   "description": "Expat is an XML parser library written in C. It is a stream-oriented parser in which an application registers handlers for things the parser might find in the XML document (like start tags).",
+   "description": "Expat is an XML parser library written in C. It is a stream-oriented parser\nin which an application registers handlers for things the parser might find\nin the XML document (like start tags).",
    "url": "https://libexpat.github.io",
    "props": {}
   },
@@ -215,7 +215,7 @@
    "name": "FFTW",
    "version": "3.3.10-GCC-13.3.0",
    "fullName": "FFTW/3.3.10-GCC-13.3.0",
-   "description": "FFTW is a C subroutine library for computing the discrete Fourier transform (DFT) in one or more dimensions, of arbitrary input size, and of both real and complex data.",
+   "description": "FFTW is a C subroutine library for computing the discrete Fourier transform (DFT)\nin one or more dimensions, of arbitrary input size, and of both real and complex data.",
    "url": "https://www.fftw.org",
    "props": {}
   },
@@ -223,7 +223,7 @@
    "name": "FFTW.MPI",
    "version": "3.3.10-gompi-2024a",
    "fullName": "FFTW.MPI/3.3.10-gompi-2024a",
-   "description": "FFTW is a C subroutine library for computing the discrete Fourier transform (DFT) in one or more dimensions, of arbitrary input size, and of both real and complex data.",
+   "description": "FFTW is a C subroutine library for computing the discrete Fourier transform (DFT)\nin one or more dimensions, of arbitrary input size, and of both real and complex data.",
    "url": "https://www.fftw.org",
    "props": {}
   },
@@ -231,7 +231,7 @@
    "name": "FLAC",
    "version": "1.4.3-GCCcore-13.3.0",
    "fullName": "FLAC/1.4.3-GCCcore-13.3.0",
-   "description": "FLAC stands for Free Lossless Audio Codec, an audio format similar to MP3, but lossless, meaning that audio is compressed in FLAC without any loss in quality.",
+   "description": "FLAC stands for Free Lossless Audio Codec, an audio format similar to MP3, but lossless, meaning\nthat audio is compressed in FLAC without any loss in quality.",
    "url": "https://xiph.org/flac/",
    "props": {}
   },
@@ -239,7 +239,7 @@
    "name": "flex",
    "version": "2.6.4",
    "fullName": "flex/2.6.4",
-   "description": "Flex (Fast Lexical Analyzer) is a tool for generating scanners. A scanner, sometimes called a tokenizer, is a program which recognizes lexical patterns in text.",
+   "description": "Flex (Fast Lexical Analyzer) is a tool for generating scanners. A scanner,\n sometimes called a tokenizer, is a program which recognizes lexical patterns\n in text.",
    "url": "http://flex.sourceforge.net/",
    "props": {}
   },
@@ -247,7 +247,7 @@
    "name": "flex",
    "version": "2.6.4-GCCcore-13.3.0",
    "fullName": "flex/2.6.4-GCCcore-13.3.0",
-   "description": "Flex (Fast Lexical Analyzer) is a tool for generating scanners. A scanner, sometimes called a tokenizer, is a program which recognizes lexical patterns in text.",
+   "description": "Flex (Fast Lexical Analyzer) is a tool for generating scanners. A scanner,\n sometimes called a tokenizer, is a program which recognizes lexical patterns\n in text.",
    "url": "https://github.com/westes/flex",
    "props": {}
   },
@@ -255,7 +255,7 @@
    "name": "FlexiBLAS",
    "version": "3.4.4-GCC-13.3.0",
    "fullName": "FlexiBLAS/3.4.4-GCC-13.3.0",
-   "description": "FlexiBLAS is a wrapper library that enables the exchange of the BLAS and LAPACK implementation used by a program without recompiling or relinking it.",
+   "description": "FlexiBLAS is a wrapper library that enables the exchange of the BLAS and LAPACK implementation\nused by a program without recompiling or relinking it.",
    "url": "https://gitlab.mpi-magdeburg.mpg.de/software/flexiblas-release",
    "props": {}
   },
@@ -271,7 +271,7 @@
    "name": "fontconfig",
    "version": "2.15.0-GCCcore-13.3.0",
    "fullName": "fontconfig/2.15.0-GCCcore-13.3.0",
-   "description": "Fontconfig is a library designed to provide system-wide font configuration, customization and application access.",
+   "description": "Fontconfig is a library designed to provide system-wide font configuration,\n customization and application access.",
    "url": "https://www.freedesktop.org/wiki/Software/fontconfig/",
    "props": {}
   },
@@ -279,7 +279,7 @@
    "name": "fonttools",
    "version": "4.53.1-GCCcore-13.3.0",
    "fullName": "fonttools/4.53.1-GCCcore-13.3.0",
-   "description": "fontTools is a library for manipulating fonts, written in Python. The project includes the TTX tool, that can convert TrueType and OpenType fonts to and from an XML text format, which is also called TTX. It supports TrueType, OpenType, AFM and to an extent Type 1 and some Mac-specific formats.",
+   "description": "fontTools is a library for manipulating fonts, written in Python.\nThe project includes the TTX tool, that can convert TrueType and OpenType fonts to and from an XML text format,\nwhich is also called TTX.\nIt supports TrueType, OpenType, AFM and to an extent Type 1 and some Mac-specific formats.",
    "url": "https://python-markdown.github.io/",
    "props": {}
   },
@@ -287,7 +287,7 @@
    "name": "foss",
    "version": "2024a",
    "fullName": "foss/2024a",
-   "description": "GNU Compiler Collection (GCC) based compiler toolchain, including OpenMPI for MPI support, OpenBLAS (BLAS and LAPACK support), FFTW and ScaLAPACK.",
+   "description": "GNU Compiler Collection (GCC) based compiler toolchain, including\n OpenMPI for MPI support, OpenBLAS (BLAS and LAPACK support), FFTW and ScaLAPACK.",
    "url": "https://easybuild.readthedocs.io/en/master/Common-toolchains.html#foss-toolchain",
    "props": {}
   },
@@ -295,7 +295,7 @@
    "name": "freetype",
    "version": "2.13.2-GCCcore-13.3.0",
    "fullName": "freetype/2.13.2-GCCcore-13.3.0",
-   "description": "FreeType 2 is a software font engine that is designed to be small, efficient, highly customizable, and portable while capable of producing high-quality output (glyph images). It can be used in graphics libraries, display servers, font conversion tools, text image generation tools, and many other products as well.",
+   "description": "FreeType 2 is a software font engine that is designed to be small, efficient,\n highly customizable, and portable while capable of producing high-quality\n output (glyph images). It can be used in graphics libraries, display servers,\n font conversion tools, text image generation tools, and many other products\n as well.",
    "url": "https://www.freetype.org",
    "props": {}
   },
@@ -311,7 +311,7 @@
    "name": "GCC",
    "version": "13.3.0",
    "fullName": "GCC/13.3.0",
-   "description": "The GNU Compiler Collection includes front ends for C, C++, Objective-C, Fortran, Java, and Ada, as well as libraries for these languages (libstdc++, libgcj,...).",
+   "description": "The GNU Compiler Collection includes front ends for C, C++, Objective-C, Fortran, Java, and Ada,\n as well as libraries for these languages (libstdc++, libgcj,...).",
    "url": "https://gcc.gnu.org/",
    "props": {}
   },
@@ -319,7 +319,7 @@
    "name": "GCCcore",
    "version": "13.3.0",
    "fullName": "GCCcore/13.3.0",
-   "description": "The GNU Compiler Collection includes front ends for C, C++, Objective-C, Fortran, Java, and Ada, as well as libraries for these languages (libstdc++, libgcj,...).",
+   "description": "The GNU Compiler Collection includes front ends for C, C++, Objective-C, Fortran, Java, and Ada,\n as well as libraries for these languages (libstdc++, libgcj,...).",
    "url": "https://gcc.gnu.org/",
    "props": {}
   },
@@ -335,7 +335,7 @@
    "name": "gettext",
    "version": "0.22.5",
    "fullName": "gettext/0.22.5",
-   "description": "GNU 'gettext' is an important step for the GNU Translation Project, as it is an asset on which we may build many other steps. This package offers to programmers, translators, and even users, a well integrated set of tools and documentation",
+   "description": "GNU 'gettext' is an important step for the GNU Translation Project, as it is an asset on which we may\nbuild many other steps. This package offers to programmers, translators, and even users, a well integrated set of tools\nand documentation",
    "url": "https://www.gnu.org/software/gettext/",
    "props": {}
   },
@@ -343,7 +343,7 @@
    "name": "gettext",
    "version": "0.22.5-GCCcore-13.3.0",
    "fullName": "gettext/0.22.5-GCCcore-13.3.0",
-   "description": "GNU 'gettext' is an important step for the GNU Translation Project, as it is an asset on which we may build many other steps. This package offers to programmers, translators, and even users, a well integrated set of tools and documentation",
+   "description": "GNU 'gettext' is an important step for the GNU Translation Project, as it is an asset on which we may\nbuild many other steps. This package offers to programmers, translators, and even users, a well integrated set of tools\nand documentation",
    "url": "https://www.gnu.org/software/gettext/",
    "props": {}
   },
@@ -351,7 +351,7 @@
    "name": "gfbf",
    "version": "2024a",
    "fullName": "gfbf/2024a",
-   "description": "GNU Compiler Collection (GCC) based compiler toolchain, including FlexiBLAS (BLAS and LAPACK support) and (serial) FFTW.",
+   "description": "GNU Compiler Collection (GCC) based compiler toolchain, including\n FlexiBLAS (BLAS and LAPACK support) and (serial) FFTW.",
    "url": "(none)",
    "props": {}
   },
@@ -367,7 +367,7 @@
    "name": "Ghostscript",
    "version": "10.03.1-GCCcore-13.3.0",
    "fullName": "Ghostscript/10.03.1-GCCcore-13.3.0",
-   "description": "Ghostscript is a versatile processor for PostScript data with the ability to render PostScript to different targets. It used to be part of the cups printing stack, but is no longer used for that.",
+   "description": "Ghostscript is a versatile processor for PostScript data with the ability to render PostScript to\n different targets. It used to be part of the cups printing stack, but is no longer used for that.",
    "url": "https://ghostscript.com",
    "props": {}
   },
@@ -375,7 +375,7 @@
    "name": "giflib",
    "version": "5.2.1-GCCcore-13.3.0",
    "fullName": "giflib/5.2.1-GCCcore-13.3.0",
-   "description": "giflib is a library for reading and writing gif images. It is API and ABI compatible with libungif which was in wide use while the LZW compression algorithm was patented.",
+   "description": "giflib is a library for reading and writing gif images.\nIt is API and ABI compatible with libungif which was in wide use while\nthe LZW compression algorithm was patented.",
    "url": "http://giflib.sourceforge.net/",
    "props": {}
   },
@@ -383,7 +383,7 @@
    "name": "git",
    "version": "2.45.1-GCCcore-13.3.0",
    "fullName": "git/2.45.1-GCCcore-13.3.0",
-   "description": "Git is a free and open source distributed version control system designed to handle everything from small to very large projects with speed and efficiency.",
+   "description": "Git is a free and open source distributed version control system designed\nto handle everything from small to very large projects with speed and efficiency.",
    "url": "https://git-scm.com",
    "props": {}
   },
@@ -399,7 +399,7 @@
    "name": "GLPK",
    "version": "5.0-GCCcore-13.3.0",
    "fullName": "GLPK/5.0-GCCcore-13.3.0",
-   "description": "The GLPK (GNU Linear Programming Kit) package is intended for solving large-scale linear programming (LP), mixed integer programming (MIP), and other related problems. It is a set of routines written in ANSI C and organized in the form of a callable library.",
+   "description": "The GLPK (GNU Linear Programming Kit) package is intended for\n solving large-scale linear programming (LP),\n mixed integer programming (MIP), and other related problems.\n It is a set of routines written in ANSI C\n and organized in the form of a callable library.",
    "url": "https://www.gnu.org/software/glpk/",
    "props": {}
   },
@@ -407,7 +407,7 @@
    "name": "GMP",
    "version": "6.3.0-GCCcore-13.3.0",
    "fullName": "GMP/6.3.0-GCCcore-13.3.0",
-   "description": "GMP is a free library for arbitrary precision arithmetic, operating on signed integers, rational numbers, and floating point numbers.",
+   "description": "GMP is a free library for arbitrary precision arithmetic, operating on signed\n integers, rational numbers, and floating point numbers.",
    "url": "https://gmplib.org/",
    "props": {}
   },
@@ -415,7 +415,7 @@
    "name": "Go",
    "version": "1.22.1",
    "fullName": "Go/1.22.1",
-   "description": "Go is an open source programming language that makes it easy to build simple, reliable, and efficient software.",
+   "description": "Go is an open source programming language that makes it easy to build\n simple, reliable, and efficient software.",
    "url": "https://www.golang.org",
    "props": {}
   },
@@ -423,7 +423,7 @@
    "name": "GObject-Introspection",
    "version": "1.80.1-GCCcore-13.3.0",
    "fullName": "GObject-Introspection/1.80.1-GCCcore-13.3.0",
-   "description": "GObject introspection is a middleware layer between C libraries (using GObject) and language bindings. The C library can be scanned at compile time and generate a metadata file, in addition to the actual native C library. Then at runtime, language bindings can read this metadata and automatically provide bindings to call into the C library.",
+   "description": "GObject introspection is a middleware layer between C libraries\n (using GObject) and language bindings. The C library can be scanned at\n compile time and generate a metadata file, in addition to the actual\n native C library. Then at runtime, language bindings can read this\n metadata and automatically provide bindings to call into the C library.",
    "url": "https://gi.readthedocs.io/en/latest/",
    "props": {}
   },
@@ -431,7 +431,7 @@
    "name": "gompi",
    "version": "2024a",
    "fullName": "gompi/2024a",
-   "description": "GNU Compiler Collection (GCC) based compiler toolchain, including OpenMPI for MPI support.",
+   "description": "GNU Compiler Collection (GCC) based compiler toolchain,\n including OpenMPI for MPI support.",
    "url": "(none)",
    "props": {}
   },
@@ -447,7 +447,7 @@
    "name": "gperf",
    "version": "3.1-GCCcore-13.3.0",
    "fullName": "gperf/3.1-GCCcore-13.3.0",
-   "description": "GNU gperf is a perfect hash function generator. For a given list of strings, it produces a hash function and hash table, in form of C or C++ code, for looking up a value depending on the input string. The hash function is perfect, which means that the hash table has no collisions, and the hash table lookup needs a single string comparison only.",
+   "description": "GNU gperf is a perfect hash function generator. For a given list of strings,\n it produces a hash function and hash table, in form of C or C++ code, for\n looking up a value depending on the input string. The hash function is\n perfect, which means that the hash table has no collisions, and the hash\n table lookup needs a single string comparison only.",
    "url": "https://www.gnu.org/software/gperf/",
    "props": {}
   },
@@ -455,7 +455,7 @@
    "name": "groff",
    "version": "1.23.0-GCCcore-13.3.0",
    "fullName": "groff/1.23.0-GCCcore-13.3.0",
-   "description": "Groff (GNU troff) is a typesetting system that reads plain text mixed with formatting commands and produces formatted output.",
+   "description": "Groff (GNU troff) is a typesetting system that reads plain text mixed with formatting commands\n and produces formatted output.",
    "url": "https://www.gnu.org/software/groff",
    "props": {}
   },
@@ -463,7 +463,7 @@
    "name": "GSL",
    "version": "2.8-GCC-13.3.0",
    "fullName": "GSL/2.8-GCC-13.3.0",
-   "description": "The GNU Scientific Library (GSL) is a numerical library for C and C++ programmers. The library provides a wide range of mathematical routines such as random number generators, special functions and least-squares fitting.",
+   "description": "The GNU Scientific Library (GSL) is a numerical library for C and C++ programmers.\n The library provides a wide range of mathematical routines such as random number generators, special functions\n and least-squares fitting.",
    "url": "https://www.gnu.org/software/gsl/",
    "props": {}
   },
@@ -487,7 +487,7 @@
    "name": "hatchling",
    "version": "1.24.2-GCCcore-13.3.0",
    "fullName": "hatchling/1.24.2-GCCcore-13.3.0",
-   "description": "Extensible, standards compliant build backend used by Hatch, a modern, extensible Python project manager.",
+   "description": "Extensible, standards compliant build backend used by Hatch,\na modern, extensible Python project manager.",
    "url": "https://hatch.pypa.io",
    "props": {}
   },
@@ -495,7 +495,7 @@
    "name": "HDF",
    "version": "4.3.0-GCCcore-13.3.0",
    "fullName": "HDF/4.3.0-GCCcore-13.3.0",
-   "description": "HDF (also known as HDF4) is a library and multi-object file format for storing and managing data between machines.",
+   "description": "HDF (also known as HDF4) is a library and multi-object file format for\n storing and managing data between machines.",
    "url": "https://support.hdfgroup.org/products/hdf4/",
    "props": {}
   },
@@ -503,7 +503,7 @@
    "name": "HDF5",
    "version": "1.14.5-gompi-2024a",
    "fullName": "HDF5/1.14.5-gompi-2024a",
-   "description": "HDF5 is a data model, library, and file format for storing and managing data. It supports an unlimited variety of datatypes, and is designed for flexible and efficient I/O and for high volume and complex data.",
+   "description": "HDF5 is a data model, library, and file format for storing and managing data.\n It supports an unlimited variety of datatypes, and is designed for flexible\n and efficient I/O and for high volume and complex data.",
    "url": "https://portal.hdfgroup.org/display/support",
    "props": {}
   },
@@ -519,7 +519,7 @@
    "name": "HMMER",
    "version": "3.4-gompi-2024a",
    "fullName": "HMMER/3.4-gompi-2024a",
-   "description": "HMMER is used for searching sequence databases for homologs of protein sequences, and for making protein sequence alignments. It implements methods using probabilistic models called profile hidden Markov models (profile HMMs). Compared to BLAST, FASTA, and other sequence alignment and database search tools based on older scoring methodology, HMMER aims to be significantly more accurate and more able to detect remote homologs because of the strength of its underlying mathematical models. In the past, this strength came at significant computational expense, but in the new HMMER3 project, HMMER is now essentially as fast as BLAST.",
+   "description": "HMMER is used for searching sequence databases for homologs\n of protein sequences, and for making protein sequence alignments. It\n implements methods using probabilistic models called profile hidden Markov\n models (profile HMMs).  Compared to BLAST, FASTA, and other sequence\n alignment and database search tools based on older scoring methodology,\n HMMER aims to be significantly more accurate and more able to detect remote\n homologs because of the strength of its underlying mathematical models. In the\n past, this strength came at significant computational expense, but in the new\n HMMER3 project, HMMER is now essentially as fast as BLAST.",
    "url": "http://hmmer.org/",
    "props": {}
   },
@@ -527,7 +527,7 @@
    "name": "hwloc",
    "version": "2.10.0-GCCcore-13.3.0",
    "fullName": "hwloc/2.10.0-GCCcore-13.3.0",
-   "description": "The Portable Hardware Locality (hwloc) software package provides a portable abstraction (across OS, versions, architectures, ...) of the hierarchical topology of modern architectures, including NUMA memory nodes, sockets, shared caches, cores and simultaneous multithreading. It also gathers various system attributes such as cache and memory information as well as the locality of I/O devices such as network interfaces, InfiniBand HCAs or GPUs. It primarily aims at helping applications with gathering information about modern computing hardware so as to exploit it accordingly and efficiently.",
+   "description": "The Portable Hardware Locality (hwloc) software package provides a portable\n abstraction (across OS, versions, architectures, ...) of the hierarchical\n topology of modern architectures, including NUMA memory nodes, sockets, shared\n caches, cores and simultaneous multithreading. It also gathers various system\n attributes such as cache and memory information as well as the locality of I/O\n devices such as network interfaces, InfiniBand HCAs or GPUs. It primarily\n aims at helping applications with gathering information about modern computing\n hardware so as to exploit it accordingly and efficiently.",
    "url": "https://www.open-mpi.org/projects/hwloc/",
    "props": {}
   },
@@ -535,7 +535,7 @@
    "name": "ICU",
    "version": "75.1-GCCcore-13.3.0",
    "fullName": "ICU/75.1-GCCcore-13.3.0",
-   "description": "ICU is a mature, widely used set of C/C++ and Java libraries providing Unicode and Globalization support for software applications.",
+   "description": "ICU is a mature, widely used set of C/C++ and Java libraries providing Unicode and Globalization\n support for software applications.",
    "url": "https://icu.unicode.org",
    "props": {}
   },
@@ -551,7 +551,7 @@
    "name": "intltool",
    "version": "0.51.0-GCCcore-13.3.0",
    "fullName": "intltool/0.51.0-GCCcore-13.3.0",
-   "description": "intltool is a set of tools to centralize translation of many different file formats using GNU gettext-compatible PO files.",
+   "description": "intltool is a set of tools to centralize translation of\n many different file formats using GNU gettext-compatible PO files.",
    "url": "https://freedesktop.org/wiki/Software/intltool/",
    "props": {}
   },
@@ -559,7 +559,7 @@
    "name": "JasPer",
    "version": "4.2.4-GCCcore-13.3.0",
    "fullName": "JasPer/4.2.4-GCCcore-13.3.0",
-   "description": "The JasPer Project is an open-source initiative to provide a free software-based reference implementation of the codec specified in the JPEG-2000 Part-1 standard.",
+   "description": "The JasPer Project is an open-source initiative to provide a free\n software-based reference implementation of the codec specified in\n the JPEG-2000 Part-1 standard.",
    "url": "https://www.ece.uvic.ca/~frodo/jasper/",
    "props": {}
   },
@@ -567,7 +567,7 @@
    "name": "Java",
    "version": "17.0.21.1",
    "fullName": "Java/17.0.21.1",
-   "description": "Java Platform, Standard Edition (Java SE) lets you develop and deploy Java applications on desktops and servers.",
+   "description": "Java Platform, Standard Edition (Java SE) lets you develop and deploy\nJava applications on desktops and servers.",
    "url": "http://openjdk.java.net",
    "props": {}
   },
@@ -575,7 +575,7 @@
    "name": "jbigkit",
    "version": "2.1-GCCcore-13.3.0",
    "fullName": "jbigkit/2.1-GCCcore-13.3.0",
-   "description": "JBIG-KIT is a software implementation of the JBIG1 data compression standard (ITU-T T.82), which was designed for bi-level image data, such as scanned documents.",
+   "description": "JBIG-KIT is a software implementation of the JBIG1 data\n compression standard (ITU-T T.82), which was designed for bi-level image\n data, such as scanned documents.",
    "url": "https://www.cl.cam.ac.uk/~mgk25/jbigkit/",
    "props": {}
   },
@@ -583,7 +583,7 @@
    "name": "json-c",
    "version": "0.17-GCCcore-13.3.0",
    "fullName": "json-c/0.17-GCCcore-13.3.0",
-   "description": "JSON-C implements a reference counting object model that allows you to easily construct JSON objects in C, output them as JSON formatted strings and parse JSON formatted strings back into the C representation of JSON objects.",
+   "description": "JSON-C implements a reference counting object model that allows you to easily construct JSON objects\n in C, output them as JSON formatted strings and parse JSON formatted strings back into the C representation of JSON\nobjects.",
    "url": "https://github.com/json-c/json-c",
    "props": {}
   },
@@ -623,7 +623,7 @@
    "name": "libevent",
    "version": "2.1.12-GCCcore-13.3.0",
    "fullName": "libevent/2.1.12-GCCcore-13.3.0",
-   "description": "The libevent API provides a mechanism to execute a callback function when a specific event occurs on a file descriptor or after a timeout has been reached. Furthermore, libevent also support callbacks due to signals or regular timeouts.",
+   "description": "The libevent API provides a mechanism to execute a callback function when\n a specific event occurs on a file descriptor or after a timeout has been\n reached.  Furthermore, libevent also support callbacks due to signals or\n regular timeouts.",
    "url": "https://libevent.org/",
    "props": {}
   },
@@ -631,7 +631,7 @@
    "name": "libfabric",
    "version": "1.21.0-GCCcore-13.3.0",
    "fullName": "libfabric/1.21.0-GCCcore-13.3.0",
-   "description": "Libfabric is a core component of OFI. It is the library that defines and exports the user-space API of OFI, and is typically the only software that applications deal with directly. It works in conjunction with provider libraries, which are often integrated directly into libfabric.",
+   "description": "Libfabric is a core component of OFI. It is the library that defines and exports\nthe user-space API of OFI, and is typically the only software that applications\ndeal with directly. It works in conjunction with provider libraries, which are\noften integrated directly into libfabric.",
    "url": "https://ofiwg.github.io/libfabric/",
    "props": {}
   },
@@ -639,7 +639,7 @@
    "name": "libffi",
    "version": "3.4.5-GCCcore-13.3.0",
    "fullName": "libffi/3.4.5-GCCcore-13.3.0",
-   "description": "The libffi library provides a portable, high level programming interface to various calling conventions. This allows a programmer to call any function specified by a call interface description at run-time.",
+   "description": "The libffi library provides a portable, high level programming interface to\n various calling conventions. This allows a programmer to call any function\n specified by a call interface description at run-time.",
    "url": "https://sourceware.org/libffi/",
    "props": {}
   },
@@ -655,7 +655,7 @@
    "name": "libgit2",
    "version": "1.8.1-GCCcore-13.3.0",
    "fullName": "libgit2/1.8.1-GCCcore-13.3.0",
-   "description": "libgit2 is a portable, pure C implementation of the Git core methods provided as a re-entrant linkable library with a solid API, allowing you to write native speed custom Git applications in any language which supports C bindings.",
+   "description": "libgit2 is a portable, pure C implementation of the Git core methods provided as a re-entrant\nlinkable library with a solid API, allowing you to write native speed custom Git applications in any language\nwhich supports C bindings.",
    "url": "https://libgit2.org/",
    "props": {}
   },
@@ -687,7 +687,7 @@
    "name": "libjpeg-turbo",
    "version": "3.0.1-GCCcore-13.3.0",
    "fullName": "libjpeg-turbo/3.0.1-GCCcore-13.3.0",
-   "description": "libjpeg-turbo is a fork of the original IJG libjpeg which uses SIMD to accelerate baseline JPEG compression and decompression. libjpeg is a library that implements JPEG image encoding, decoding and transcoding.",
+   "description": "libjpeg-turbo is a fork of the original IJG libjpeg which uses SIMD to\n accelerate baseline JPEG compression and decompression. libjpeg is a library\n that implements JPEG image encoding, decoding and transcoding.",
    "url": "https://sourceforge.net/projects/libjpeg-turbo/",
    "props": {}
   },
@@ -695,7 +695,7 @@
    "name": "libogg",
    "version": "1.3.5-GCCcore-13.3.0",
    "fullName": "libogg/1.3.5-GCCcore-13.3.0",
-   "description": "Ogg is a multimedia container format, and the native file and stream format for the Xiph.org multimedia codecs.",
+   "description": "Ogg is a multimedia container format, and the native file and stream format for the Xiph.org\nmultimedia codecs.",
    "url": "https://xiph.org/ogg/",
    "props": {}
   },
@@ -703,7 +703,7 @@
    "name": "libopus",
    "version": "1.5.2-GCCcore-13.3.0",
    "fullName": "libopus/1.5.2-GCCcore-13.3.0",
-   "description": "Opus is a totally open, royalty-free, highly versatile audio codec. Opus is unmatched for interactive speech and music transmission over the Internet, but is also intended for storage and streaming applications. It is standardized by the Internet Engineering Task Force (IETF) as RFC 6716 which incorporated technology from Skype\u2019s SILK codec and Xiph.Org\u2019s CELT codec.",
+   "description": "Opus is a totally open, royalty-free, highly versatile audio codec. Opus is unmatched for interactive\n speech and music transmission over the Internet, but is also intended for storage and streaming applications. It is\n standardized by the Internet Engineering Task Force (IETF) as RFC 6716 which incorporated technology from Skype\u2019s\n SILK codec and Xiph.Org\u2019s CELT codec.",
    "url": "https://www.opus-codec.org/",
    "props": {}
   },
@@ -727,7 +727,7 @@
    "name": "libreadline",
    "version": "8.2-GCCcore-13.3.0",
    "fullName": "libreadline/8.2-GCCcore-13.3.0",
-   "description": "The GNU Readline library provides a set of functions for use by applications that allow users to edit command lines as they are typed in. Both Emacs and vi editing modes are available. The Readline library includes additional functions to maintain a list of previously-entered command lines, to recall and perhaps reedit those lines, and perform csh-like history expansion on previous commands.",
+   "description": "The GNU Readline library provides a set of functions for use by applications\n that allow users to edit command lines as they are typed in. Both Emacs and\n vi editing modes are available. The Readline library includes additional\n functions to maintain a list of previously-entered command lines, to recall\n and perhaps reedit those lines, and perform csh-like history expansion on\n previous commands.",
    "url": "https://tiswww.case.edu/php/chet/readline/rltop.html",
    "props": {}
   },
@@ -735,7 +735,7 @@
    "name": "libsndfile",
    "version": "1.2.2-GCCcore-13.3.0",
    "fullName": "libsndfile/1.2.2-GCCcore-13.3.0",
-   "description": "Libsndfile is a C library for reading and writing files containing sampled sound (such as MS Windows WAV and the Apple/SGI AIFF format) through one standard library interface.",
+   "description": "Libsndfile is a C library for reading and writing files containing sampled sound\n (such as MS Windows WAV and the Apple/SGI AIFF format) through one standard library interface.",
    "url": "http://www.mega-nerd.com/libsndfile",
    "props": {}
   },
@@ -759,7 +759,7 @@
    "name": "libtool",
    "version": "2.4.7-GCCcore-13.3.0",
    "fullName": "libtool/2.4.7-GCCcore-13.3.0",
-   "description": "GNU libtool is a generic library support script. Libtool hides the complexity of using shared libraries behind a consistent, portable interface.",
+   "description": "GNU libtool is a generic library support script. Libtool hides the complexity\n of using shared libraries behind a consistent, portable interface.",
    "url": "https://www.gnu.org/software/libtool",
    "props": {}
   },
@@ -767,7 +767,7 @@
    "name": "libunwind",
    "version": "1.8.1-GCCcore-13.3.0",
    "fullName": "libunwind/1.8.1-GCCcore-13.3.0",
-   "description": "The primary goal of libunwind is to define a portable and efficient C programming interface (API) to determine the call-chain of a program. The API additionally provides the means to manipulate the preserved (callee-saved) state of each call-frame and to resume execution at any point in the call-chain (non-local goto). The API supports both local (same-process) and remote (across-process) operation. As such, the API is useful in a number of applications",
+   "description": "The primary goal of libunwind is to define a portable and efficient C programming interface\n (API) to determine the call-chain of a program. The API additionally provides the means to manipulate the\n preserved (callee-saved) state of each call-frame and to resume execution at any point in the call-chain\n (non-local goto). The API supports both local (same-process) and remote (across-process) operation.\n As such, the API is useful in a number of applications",
    "url": "https://www.nongnu.org/libunwind/",
    "props": {}
   },
@@ -775,7 +775,7 @@
    "name": "libvorbis",
    "version": "1.3.7-GCCcore-13.3.0",
    "fullName": "libvorbis/1.3.7-GCCcore-13.3.0",
-   "description": "Ogg Vorbis is a fully open, non-proprietary, patent-and-royalty-free, general-purpose compressed audio format",
+   "description": "Ogg Vorbis is a fully open, non-proprietary, patent-and-royalty-free, general-purpose compressed\naudio format",
    "url": "https://xiph.org/vorbis/",
    "props": {}
   },
@@ -783,7 +783,7 @@
    "name": "libxml2",
    "version": "2.12.7-GCCcore-13.3.0",
    "fullName": "libxml2/2.12.7-GCCcore-13.3.0",
-   "description": "Libxml2 is the XML C parser and toolchain developed for the Gnome project (but usable outside of the Gnome platform).",
+   "description": "Libxml2 is the XML C parser and toolchain developed for the Gnome project\n (but usable outside of the Gnome platform).",
    "url": "http://xmlsoft.org/",
    "props": {}
   },
@@ -791,7 +791,7 @@
    "name": "libxslt",
    "version": "1.1.42-GCCcore-13.3.0",
    "fullName": "libxslt/1.1.42-GCCcore-13.3.0",
-   "description": "Libxslt is the XSLT C library developed for the GNOME project (but usable outside of the Gnome platform).",
+   "description": "Libxslt is the XSLT C library developed for the GNOME project\n (but usable outside of the Gnome platform).",
    "url": "http://xmlsoft.org/",
    "props": {}
   },
@@ -799,7 +799,7 @@
    "name": "lit",
    "version": "18.1.8-GCCcore-13.3.0",
    "fullName": "lit/18.1.8-GCCcore-13.3.0",
-   "description": "lit is a portable tool for executing LLVM and Clang style test suites, summarizing their results, and providing indication of failures.",
+   "description": "lit is a portable tool for executing LLVM and Clang style test suites, summarizing their results, and\nproviding indication of failures.",
    "url": "https://llvm.org/docs/CommandGuide/lit.html",
    "props": {}
   },
@@ -807,7 +807,7 @@
    "name": "LittleCMS",
    "version": "2.16-GCCcore-13.3.0",
    "fullName": "LittleCMS/2.16-GCCcore-13.3.0",
-   "description": "Little CMS intends to be an OPEN SOURCE small-footprint color management engine, with special focus on accuracy and performance.",
+   "description": "Little CMS intends to be an OPEN SOURCE small-footprint color management engine,\n with special focus on accuracy and performance.",
    "url": "https://www.littlecms.com/",
    "props": {}
   },
@@ -815,7 +815,7 @@
    "name": "LLVM",
    "version": "18.1.8-GCCcore-13.3.0-minimal",
    "fullName": "LLVM/18.1.8-GCCcore-13.3.0-minimal",
-   "description": "The LLVM Core libraries provide a modern source- and target-independent optimizer, along with code generation support for many popular CPUs (as well as some less common ones!) These libraries are built around a well specified code representation known as the LLVM intermediate representation (\"LLVM IR\"). The LLVM Core libraries are well documented, and it is particularly easy to invent your own language (or port an existing compiler) to use LLVM as an optimizer and code generator.",
+   "description": "The LLVM Core libraries provide a modern source- and target-independent\n optimizer, along with code generation support for many popular CPUs\n (as well as some less common ones!) These libraries are built around a well\n specified code representation known as the LLVM intermediate representation\n (\"LLVM IR\"). The LLVM Core libraries are well documented, and it is\n particularly easy to invent your own language (or port an existing compiler)\n to use LLVM as an optimizer and code generator.",
    "url": "https://llvm.org/",
    "props": {}
   },
@@ -823,7 +823,7 @@
    "name": "lz4",
    "version": "1.9.4-GCCcore-13.3.0",
    "fullName": "lz4/1.9.4-GCCcore-13.3.0",
-   "description": "LZ4 is lossless compression algorithm, providing compression speed at 400 MB/s per core. It features an extremely fast decoder, with speed in multiple GB/s per core.",
+   "description": "LZ4 is lossless compression algorithm, providing compression speed at 400 MB/s per core.\n It features an extremely fast decoder, with speed in multiple GB/s per core.",
    "url": "https://lz4.github.io/lz4/",
    "props": {}
   },
@@ -831,7 +831,7 @@
    "name": "M4",
    "version": "1.4.19",
    "fullName": "M4/1.4.19",
-   "description": "GNU M4 is an implementation of the traditional Unix macro processor. It is mostly SVR4 compatible although it has some extensions (for example, handling more than 9 positional parameters to macros). GNU M4 also has built-in functions for including files, running shell commands, doing arithmetic, etc.",
+   "description": "GNU M4 is an implementation of the traditional Unix macro processor. It is\n mostly SVR4 compatible although it has some extensions (for example, handling\n more than 9 positional parameters to macros). GNU M4 also has built-in\n functions for including files, running shell commands, doing arithmetic, etc.",
    "url": "https://www.gnu.org/software/m4/m4.html",
    "props": {}
   },
@@ -839,7 +839,7 @@
    "name": "M4",
    "version": "1.4.19-GCCcore-13.3.0",
    "fullName": "M4/1.4.19-GCCcore-13.3.0",
-   "description": "GNU M4 is an implementation of the traditional Unix macro processor. It is mostly SVR4 compatible although it has some extensions (for example, handling more than 9 positional parameters to macros). GNU M4 also has built-in functions for including files, running shell commands, doing arithmetic, etc.",
+   "description": "GNU M4 is an implementation of the traditional Unix macro processor. It is mostly SVR4 compatible\n  although it has some extensions (for example, handling more than 9 positional parameters to macros).\n GNU M4 also has built-in functions for including files, running shell commands, doing arithmetic, etc.",
    "url": "https://www.gnu.org/software/m4/m4.html",
    "props": {}
   },
@@ -863,7 +863,7 @@
    "name": "maturin",
    "version": "1.6.0-GCCcore-13.3.0",
    "fullName": "maturin/1.6.0-GCCcore-13.3.0",
-   "description": "This project is meant as a zero configuration replacement for setuptools-rust and milksnake. It supports building wheels for python 3.5+ on windows, linux, mac and freebsd, can upload them to pypi and has basic pypy and graalpy support.",
+   "description": "This project is meant as a zero configuration\nreplacement for setuptools-rust and milksnake. It supports building\nwheels for python 3.5+ on windows, linux, mac and freebsd, can upload\nthem to pypi and has basic pypy and graalpy support.",
    "url": "https://github.com/pyo3/maturin",
    "props": {}
   },
@@ -871,7 +871,7 @@
    "name": "Mesa",
    "version": "24.1.3-GCCcore-13.3.0",
    "fullName": "Mesa/24.1.3-GCCcore-13.3.0",
-   "description": "Mesa is an open-source implementation of the OpenGL specification - a system for rendering interactive 3D graphics.",
+   "description": "Mesa is an open-source implementation of the OpenGL specification -\n a system for rendering interactive 3D graphics.",
    "url": "https://www.mesa3d.org/",
    "props": {}
   },
@@ -887,7 +887,7 @@
    "name": "MPFR",
    "version": "4.2.1-GCCcore-13.3.0",
    "fullName": "MPFR/4.2.1-GCCcore-13.3.0",
-   "description": "The MPFR library is a C library for multiple-precision floating-point computations with correct rounding.",
+   "description": "The MPFR library is a C library for multiple-precision floating-point\n computations with correct rounding.",
    "url": "https://www.mpfr.org",
    "props": {}
   },
@@ -903,7 +903,7 @@
    "name": "ncurses",
    "version": "6.5",
    "fullName": "ncurses/6.5",
-   "description": "The Ncurses (new curses) library is a free software emulation of curses in System V Release 4.0, and more. It uses Terminfo format, supports pads and color and multiple highlights and forms characters and function-key mapping, and has all the other SYSV-curses enhancements over BSD Curses.",
+   "description": "The Ncurses (new curses) library is a free software emulation of curses in\n System V Release 4.0, and more. It uses Terminfo format, supports pads and\n color and multiple highlights and forms characters and function-key mapping,\n and has all the other SYSV-curses enhancements over BSD Curses.",
    "url": "https://www.gnu.org/software/ncurses/",
    "props": {}
   },
@@ -911,7 +911,7 @@
    "name": "ncurses",
    "version": "6.5-GCCcore-13.3.0",
    "fullName": "ncurses/6.5-GCCcore-13.3.0",
-   "description": "The Ncurses (new curses) library is a free software emulation of curses in System V Release 4.0, and more. It uses Terminfo format, supports pads and color and multiple highlights and forms characters and function-key mapping, and has all the other SYSV-curses enhancements over BSD Curses.",
+   "description": "The Ncurses (new curses) library is a free software emulation of curses in\n System V Release 4.0, and more. It uses Terminfo format, supports pads and\n color and multiple highlights and forms characters and function-key mapping,\n and has all the other SYSV-curses enhancements over BSD Curses.",
    "url": "https://www.gnu.org/software/ncurses/",
    "props": {}
   },
@@ -919,7 +919,7 @@
    "name": "netCDF",
    "version": "4.9.2-gompi-2024a",
    "fullName": "netCDF/4.9.2-gompi-2024a",
-   "description": "NetCDF (network Common Data Form) is a set of software libraries and machine-independent data formats that support the creation, access, and sharing of array-oriented scientific data.",
+   "description": "NetCDF (network Common Data Form) is a set of software libraries\n and machine-independent data formats that support the creation, access, and sharing of array-oriented\n scientific data.",
    "url": "https://www.unidata.ucar.edu/software/netcdf/",
    "props": {}
   },
@@ -927,7 +927,7 @@
    "name": "nettle",
    "version": "3.10-GCCcore-13.3.0",
    "fullName": "nettle/3.10-GCCcore-13.3.0",
-   "description": "Nettle is a cryptographic library that is designed to fit easily in more or less any context: In crypto toolkits for object-oriented languages (C++, Python, Pike, ...), in applications like LSH or GNUPG, or even in kernel space.",
+   "description": "Nettle is a cryptographic library that is designed to fit easily\n in more or less any context: In crypto toolkits for object-oriented\n languages (C++, Python, Pike, ...), in applications like LSH or GNUPG,\n or even in kernel space.",
    "url": "https://www.lysator.liu.se/~nisse/nettle/",
    "props": {}
   },
@@ -951,7 +951,7 @@
    "name": "NLopt",
    "version": "2.7.1-GCCcore-13.3.0",
    "fullName": "NLopt/2.7.1-GCCcore-13.3.0",
-   "description": "NLopt is a free/open-source library for nonlinear optimization, providing a common interface for a number of different free optimization routines available online as well as original implementations of various other algorithms.",
+   "description": "NLopt is a free/open-source library for nonlinear optimization,\n providing a common interface for a number of different free optimization routines\n available online as well as original implementations of various other algorithms.",
    "url": "http://ab-initio.mit.edu/wiki/index.php/NLopt",
    "props": {}
   },
@@ -959,7 +959,7 @@
    "name": "nodejs",
    "version": "20.13.1-GCCcore-13.3.0",
    "fullName": "nodejs/20.13.1-GCCcore-13.3.0",
-   "description": "Node.js is a platform built on Chrome's JavaScript runtime for easily building fast, scalable network applications. Node.js uses an event-driven, non-blocking I/O model that makes it lightweight and efficient, perfect for data-intensive real-time applications that run across distributed devices.",
+   "description": "Node.js is a platform built on Chrome's JavaScript runtime\n for easily building fast, scalable network applications. Node.js uses an\n event-driven, non-blocking I/O model that makes it lightweight and efficient,\n perfect for data-intensive real-time applications that run across distributed devices.",
    "url": "https://nodejs.org",
    "props": {}
   },
@@ -967,7 +967,7 @@
    "name": "numactl",
    "version": "2.0.18-GCCcore-13.3.0",
    "fullName": "numactl/2.0.18-GCCcore-13.3.0",
-   "description": "The numactl program allows you to run your application program on specific cpu's and memory nodes. It does this by supplying a NUMA memory policy to the operating system before running your program. The libnuma library provides convenient ways for you to add NUMA memory policies into your own program.",
+   "description": "The numactl program allows you to run your application program on specific\n cpu's and memory nodes. It does this by supplying a NUMA memory policy to\n the operating system before running your program. The libnuma library provides\n convenient ways for you to add NUMA memory policies into your own program.",
    "url": "https://github.com/numactl/numactl",
    "props": {}
   },
@@ -991,7 +991,7 @@
    "name": "OpenSSL",
    "version": "3",
    "fullName": "OpenSSL/3",
-   "description": "The OpenSSL Project is a collaborative effort to develop a robust, commercial-grade, full-featured, and Open Source toolchain implementing the Secure Sockets Layer (SSL v2/v3) and Transport Layer Security (TLS v1) protocols as well as a full-strength general purpose cryptography library.",
+   "description": "The OpenSSL Project is a collaborative effort to develop a robust, commercial-grade, full-featured,\n and Open Source toolchain implementing the Secure Sockets Layer (SSL v2/v3) and Transport Layer Security (TLS v1)\n protocols as well as a full-strength general purpose cryptography library.",
    "url": "https://www.openssl.org/",
    "props": {}
   },
@@ -999,7 +999,7 @@
    "name": "Pango",
    "version": "1.54.0-GCCcore-13.3.0",
    "fullName": "Pango/1.54.0-GCCcore-13.3.0",
-   "description": "Pango is a library for laying out and rendering of text, with an emphasis on internationalization. Pango can be used anywhere that text layout is needed, though most of the work on Pango so far has been done in the context of the GTK+ widget toolkit. Pango forms the core of text and font handling for GTK+-2.x.",
+   "description": "Pango is a library for laying out and rendering of text, with an emphasis on internationalization.\nPango can be used anywhere that text layout is needed, though most of the work on Pango so far has been done in the\ncontext of the GTK+ widget toolkit. Pango forms the core of text and font handling for GTK+-2.x.",
    "url": "https://pango.gnome.org/",
    "props": {}
   },
@@ -1015,7 +1015,7 @@
    "name": "PCRE",
    "version": "8.45-GCCcore-13.3.0",
    "fullName": "PCRE/8.45-GCCcore-13.3.0",
-   "description": "The PCRE library is a set of functions that implement regular expression pattern matching using the same syntax and semantics as Perl 5.",
+   "description": "The PCRE library is a set of functions that implement regular expression\n pattern matching using the same syntax and semantics as Perl 5.",
    "url": "https://www.pcre.org/",
    "props": {}
   },
@@ -1023,7 +1023,7 @@
    "name": "PCRE2",
    "version": "10.43-GCCcore-13.3.0",
    "fullName": "PCRE2/10.43-GCCcore-13.3.0",
-   "description": "The PCRE library is a set of functions that implement regular expression pattern matching using the same syntax and semantics as Perl 5.",
+   "description": "The PCRE library is a set of functions that implement regular expression pattern matching using the same syntax\n and semantics as Perl 5.",
    "url": "https://www.pcre.org/",
    "props": {}
   },
@@ -1031,7 +1031,7 @@
    "name": "Perl",
    "version": "5.38.0",
    "fullName": "Perl/5.38.0",
-   "description": "Larry Wall's Practical Extraction and Report Language Includes a small selection of extra CPAN packages for core functionality.",
+   "description": "Larry Wall's Practical Extraction and Report Language\n\nIncludes a small selection of extra CPAN packages for core functionality.",
    "url": "https://www.perl.org/",
    "props": {}
   },
@@ -1039,7 +1039,7 @@
    "name": "Perl",
    "version": "5.38.2-GCCcore-13.3.0",
    "fullName": "Perl/5.38.2-GCCcore-13.3.0",
-   "description": "Larry Wall's Practical Extraction and Report Language Includes a small selection of extra CPAN packages for core functionality.",
+   "description": "Larry Wall's Practical Extraction and Report Language\n\nIncludes a small selection of extra CPAN packages for core functionality.",
    "url": "https://www.perl.org/",
    "props": {}
   },
@@ -1055,7 +1055,7 @@
    "name": "pixman",
    "version": "0.43.4-GCCcore-13.3.0",
    "fullName": "pixman/0.43.4-GCCcore-13.3.0",
-   "description": "Pixman is a low-level software library for pixel manipulation, providing features such as image compositing and trapezoid rasterization. Important users of pixman are the cairo graphics library and the X server.",
+   "description": "Pixman is a low-level software library for pixel manipulation, providing\n features such as image compositing and trapezoid rasterization. Important\n users of pixman are the cairo graphics library and the X server.",
    "url": "http://www.pixman.org/",
    "props": {}
   },
@@ -1063,7 +1063,7 @@
    "name": "pkgconf",
    "version": "1.8.0",
    "fullName": "pkgconf/1.8.0",
-   "description": "pkgconf is a program which helps to configure compiler and linker flags for development libraries. It is similar to pkg-config from freedesktop.org.",
+   "description": "pkgconf is a program which helps to configure compiler and linker flags for development libraries.\n It is similar to pkg-config from freedesktop.org.",
    "url": "https://github.com/pkgconf/pkgconf",
    "props": {}
   },
@@ -1071,7 +1071,7 @@
    "name": "pkgconf",
    "version": "2.2.0-GCCcore-13.3.0",
    "fullName": "pkgconf/2.2.0-GCCcore-13.3.0",
-   "description": "pkgconf is a program which helps to configure compiler and linker flags for development libraries. It is similar to pkg-config from freedesktop.org.",
+   "description": "pkgconf is a program which helps to configure compiler and linker flags for development libraries.\n It is similar to pkg-config from freedesktop.org.",
    "url": "https://github.com/pkgconf/pkgconf",
    "props": {}
   },
@@ -1079,7 +1079,7 @@
    "name": "PMIx",
    "version": "5.0.2-GCCcore-13.3.0",
    "fullName": "PMIx/5.0.2-GCCcore-13.3.0",
-   "description": "Process Management for Exascale Environments PMI Exascale (PMIx) represents an attempt to provide an extended version of the PMI standard specifically designed to support clusters up to and including exascale sizes. The overall objective of the project is not to branch the existing pseudo-standard definitions - in fact, PMIx fully supports both of the existing PMI-1 and PMI-2 APIs - but rather to (a) augment and extend those APIs to eliminate some current restrictions that impact scalability, and (b) provide a reference implementation of the PMI-server that demonstrates the desired level of scalability.",
+   "description": "Process Management for Exascale Environments\nPMI Exascale (PMIx) represents an attempt to\nprovide an extended version of the PMI standard specifically designed\nto support clusters up to and including exascale sizes. The overall\nobjective of the project is not to branch the existing pseudo-standard\ndefinitions - in fact, PMIx fully supports both of the existing PMI-1\nand PMI-2 APIs - but rather to (a) augment and extend those APIs to\neliminate some current restrictions that impact scalability, and (b)\nprovide a reference implementation of the PMI-server that demonstrates\nthe desired level of scalability.",
    "url": "https://pmix.org/",
    "props": {}
   },
@@ -1087,7 +1087,7 @@
    "name": "poetry",
    "version": "1.8.3-GCCcore-13.3.0",
    "fullName": "poetry/1.8.3-GCCcore-13.3.0",
-   "description": "Python packaging and dependency management made easy. Poetry helps you declare, manage and install dependencies of Python projects, ensuring you have the right stack everywhere.",
+   "description": "Python packaging and dependency management made easy. Poetry helps you declare, manage and install\n dependencies of Python projects, ensuring you have the right stack everywhere.",
    "url": "https://python-poetry.org",
    "props": {}
   },
@@ -1095,7 +1095,7 @@
    "name": "PostgreSQL",
    "version": "16.4-GCCcore-13.3.0",
    "fullName": "PostgreSQL/16.4-GCCcore-13.3.0",
-   "description": "PostgreSQL is a powerful, open source object-relational database system. It is fully ACID compliant, has full support for foreign keys, joins, views, triggers, and stored procedures (in multiple languages). It includes most SQL:2008 data types, including INTEGER, NUMERIC, BOOLEAN, CHAR, VARCHAR, DATE, INTERVAL, and TIMESTAMP. It also supports storage of binary large objects, including pictures, sounds, or video. It has native programming interfaces for C/C++, Java, .Net, Perl, Python, Ruby, Tcl, ODBC, among others, and exceptional documentation.",
+   "description": "PostgreSQL is a powerful, open source object-relational database system.\n It is fully ACID compliant, has full support for foreign keys,\n joins, views, triggers, and stored procedures (in multiple languages).\n It includes most SQL:2008 data types, including INTEGER,\n NUMERIC, BOOLEAN, CHAR, VARCHAR, DATE, INTERVAL, and TIMESTAMP.\n It also supports storage of binary large objects, including pictures,\n sounds, or video. It has native programming interfaces for C/C++, Java,\n .Net, Perl, Python, Ruby, Tcl, ODBC, among others, and exceptional documentation.",
    "url": "https://www.postgresql.org/",
    "props": {}
   },
@@ -1103,7 +1103,7 @@
    "name": "PROJ",
    "version": "9.4.1-GCCcore-13.3.0",
    "fullName": "PROJ/9.4.1-GCCcore-13.3.0",
-   "description": "Program proj is a standard Unix filter function which converts geographic longitude and latitude coordinates into cartesian coordinates",
+   "description": "Program proj is a standard Unix filter function which converts\ngeographic longitude and latitude coordinates into cartesian coordinates",
    "url": "https://proj.org",
    "props": {}
   },
@@ -1119,7 +1119,7 @@
    "name": "Python",
    "version": "3.12.3-GCCcore-13.3.0",
    "fullName": "Python/3.12.3-GCCcore-13.3.0",
-   "description": "Python is a programming language that lets you work more quickly and integrate your systems more effectively.",
+   "description": "Python is a programming language that lets you work more quickly and integrate your systems\n more effectively.",
    "url": "https://python.org/",
    "props": {}
   },
@@ -1135,7 +1135,7 @@
    "name": "Qhull",
    "version": "2020.2-GCCcore-13.3.0",
    "fullName": "Qhull/2020.2-GCCcore-13.3.0",
-   "description": "Qhull computes the convex hull, Delaunay triangulation, Voronoi diagram, halfspace intersection about a point, furthest-site Delaunay triangulation, and furthest-site Voronoi diagram. The source code runs in 2-d, 3-d, 4-d, and higher dimensions. Qhull implements the Quickhull algorithm for computing the convex hull.",
+   "description": "Qhull computes the convex hull, Delaunay triangulation, Voronoi diagram,\n halfspace intersection about a point, furthest-site Delaunay triangulation,\n and furthest-site Voronoi diagram. The source code runs in 2-d, 3-d, 4-d, and\n higher dimensions. Qhull implements the Quickhull algorithm for computing the\n convex hull.",
    "url": "http://www.qhull.org",
    "props": {}
   },
@@ -1143,7 +1143,7 @@
    "name": "R",
    "version": "4.4.2-gfbf-2024a",
    "fullName": "R/4.4.2-gfbf-2024a",
-   "description": "R is a free software environment for statistical computing and graphics.",
+   "description": "R is a free software environment for statistical computing\n and graphics.",
    "url": "https://www.r-project.org/",
    "props": {}
   },
@@ -1159,7 +1159,7 @@
    "name": "Rust",
    "version": "1.78.0-GCCcore-13.3.0",
    "fullName": "Rust/1.78.0-GCCcore-13.3.0",
-   "description": "Rust is a systems programming language that runs blazingly fast, prevents segfaults, and guarantees thread safety.",
+   "description": "Rust is a systems programming language that runs blazingly fast, prevents segfaults,\n and guarantees thread safety.",
    "url": "https://www.rust-lang.org",
    "props": {}
   },
@@ -1167,7 +1167,7 @@
    "name": "ScaLAPACK",
    "version": "2.2.0-gompi-2024a-fb",
    "fullName": "ScaLAPACK/2.2.0-gompi-2024a-fb",
-   "description": "The ScaLAPACK (or Scalable LAPACK) library includes a subset of LAPACK routines redesigned for distributed memory MIMD parallel computers.",
+   "description": "The ScaLAPACK (or Scalable LAPACK) library includes a subset of LAPACK routines\n redesigned for distributed memory MIMD parallel computers.",
    "url": "https://www.netlib.org/scalapack/",
    "props": {}
   },
@@ -1175,7 +1175,7 @@
    "name": "scikit-build",
    "version": "0.17.6-GCCcore-13.3.0",
    "fullName": "scikit-build/0.17.6-GCCcore-13.3.0",
-   "description": "Scikit-Build, or skbuild, is an improved build system generator for CPython C/C++/Fortran/Cython extensions.",
+   "description": "Scikit-Build, or skbuild, is an improved build system generator\nfor CPython C/C++/Fortran/Cython extensions.",
    "url": "https://scikit-build.readthedocs.io/en/latest",
    "props": {}
   },
@@ -1183,7 +1183,7 @@
    "name": "setuptools-rust",
    "version": "1.9.0-GCCcore-13.3.0",
    "fullName": "setuptools-rust/1.9.0-GCCcore-13.3.0",
-   "description": "setuptools-rust is a plugin for setuptools to build Rust Python extensions implemented with PyO3 or rust-cpython.",
+   "description": "setuptools-rust is a plugin for setuptools to build Rust Python extensions\nimplemented with PyO3 or rust-cpython.",
    "url": "https://github.com/PyO3/setuptools-rust",
    "props": {}
   },
@@ -1191,7 +1191,7 @@
    "name": "snappy",
    "version": "1.2.1-GCCcore-13.3.0",
    "fullName": "snappy/1.2.1-GCCcore-13.3.0",
-   "description": "Snappy is a compression/decompression library. It does not aim for maximum compression, or compatibility with any other compression library; instead, it aims for very high speeds and reasonable compression.",
+   "description": "Snappy is a compression/decompression library. It does not aim\nfor maximum compression, or compatibility with any other compression library;\ninstead, it aims for very high speeds and reasonable compression.",
    "url": "https://github.com/google/snappy",
    "props": {}
   },
@@ -1215,7 +1215,7 @@
    "name": "Tcl",
    "version": "8.6.14-GCCcore-13.3.0",
    "fullName": "Tcl/8.6.14-GCCcore-13.3.0",
-   "description": "Tcl (Tool Command Language) is a very powerful but easy to learn dynamic programming language, suitable for a very wide range of uses, including web and desktop applications, networking, administration, testing and many more.",
+   "description": "Tcl (Tool Command Language) is a very powerful but easy to learn dynamic\n programming language, suitable for a very wide range of uses, including web\n and desktop applications, networking, administration, testing and many more.",
    "url": "https://www.tcl.tk/",
    "props": {}
   },
@@ -1223,7 +1223,7 @@
    "name": "Tk",
    "version": "8.6.14-GCCcore-13.3.0",
    "fullName": "Tk/8.6.14-GCCcore-13.3.0",
-   "description": "Tk is an open source, cross-platform widget toolchain that provides a library of basic elements for building a graphical user interface (GUI) in many different programming languages.",
+   "description": "Tk is an open source, cross-platform widget toolchain that provides a library of basic elements for\n building a graphical user interface (GUI) in many different programming languages.",
    "url": "https://www.tcl.tk/",
    "props": {}
   },
@@ -1231,7 +1231,7 @@
    "name": "UCC",
    "version": "1.3.0-GCCcore-13.3.0",
    "fullName": "UCC/1.3.0-GCCcore-13.3.0",
-   "description": "UCC (Unified Collective Communication) is a collective communication operations API and library that is flexible, complete, and feature-rich for current and emerging programming models and runtimes.",
+   "description": "UCC (Unified Collective Communication) is a collective\ncommunication operations API and library that is flexible, complete, and\nfeature-rich for current and emerging programming models and runtimes.",
    "url": "https://www.openucx.org/",
    "props": {}
   },
@@ -1239,7 +1239,7 @@
    "name": "UCX",
    "version": "1.16.0-GCCcore-13.3.0",
    "fullName": "UCX/1.16.0-GCCcore-13.3.0",
-   "description": "Unified Communication X An open-source production grade communication framework for data centric and high-performance applications",
+   "description": "Unified Communication X\nAn open-source production grade communication framework for data centric\nand high-performance applications",
    "url": "https://www.openucx.org/",
    "props": {}
   },
@@ -1247,7 +1247,7 @@
    "name": "UDUNITS",
    "version": "2.2.28-GCCcore-13.3.0",
    "fullName": "UDUNITS/2.2.28-GCCcore-13.3.0",
-   "description": "UDUNITS supports conversion of unit specifications between formatted and binary forms, arithmetic manipulation of units, and conversion of values between compatible scales of measurement.",
+   "description": "UDUNITS supports conversion of unit specifications between formatted and binary forms,\n arithmetic manipulation of units, and conversion of values between compatible scales of measurement.",
    "url": "https://www.unidata.ucar.edu/software/udunits/",
    "props": {}
   },
@@ -1255,7 +1255,7 @@
    "name": "UnZip",
    "version": "6.0-GCCcore-13.3.0",
    "fullName": "UnZip/6.0-GCCcore-13.3.0",
-   "description": "UnZip is an extraction utility for archives compressed in .zip format (also called \"zipfiles\"). Although highly compatible both with PKWARE's PKZIP and PKUNZIP utilities for MS-DOS and with Info-ZIP's own Zip program, our primary objectives have been portability and non-MSDOS functionality.",
+   "description": "UnZip is an extraction utility for archives compressed\nin .zip format (also called \"zipfiles\"). Although highly compatible both\nwith PKWARE's PKZIP and PKUNZIP utilities for MS-DOS and with Info-ZIP's\nown Zip program, our primary objectives have been portability and\nnon-MSDOS functionality.",
    "url": "http://www.info-zip.org/UnZip.html",
    "props": {}
   },
@@ -1279,7 +1279,7 @@
    "name": "Wayland",
    "version": "1.23.0-GCCcore-13.3.0",
    "fullName": "Wayland/1.23.0-GCCcore-13.3.0",
-   "description": "Wayland is a project to define a protocol for a compositor to talk to its clients as well as a library implementation of the protocol. The compositor can be a standalone display server running on Linux kernel modesetting and evdev input devices, an X application, or a wayland client itself. The clients can be traditional applications, X servers (rootless or fullscreen) or other display servers.",
+   "description": "Wayland is a project to define a protocol for a compositor to talk to\n its clients as well as a library implementation of the protocol.  The\n compositor can be a standalone display server running on Linux kernel\n modesetting and evdev input devices, an X application, or a wayland\n client itself.  The clients can be traditional applications, X servers\n (rootless or fullscreen) or other display servers.",
    "url": "https://wayland.freedesktop.org/",
    "props": {}
   },
@@ -1295,7 +1295,7 @@
    "name": "Xerces-C++",
    "version": "3.2.5-GCCcore-13.3.0",
    "fullName": "Xerces-C++/3.2.5-GCCcore-13.3.0",
-   "description": "Xerces-C++ is a validating XML parser written in a portable subset of C++. Xerces-C++ makes it easy to give your application the ability to read and write XML data. A shared library is provided for parsing, generating, manipulating, and validating XML documents using the DOM, SAX, and SAX2 APIs.",
+   "description": "Xerces-C++ is a validating XML parser written in a portable\nsubset of C++. Xerces-C++ makes it easy to give your application the ability to\nread and write XML data. A shared library is provided for parsing, generating,\nmanipulating, and validating XML documents using the DOM, SAX, and SAX2\nAPIs.",
    "url": "https://xerces.apache.org/xerces-c/",
    "props": {}
   },
@@ -1311,7 +1311,7 @@
    "name": "Xvfb",
    "version": "21.1.14-GCCcore-13.3.0",
    "fullName": "Xvfb/21.1.14-GCCcore-13.3.0",
-   "description": "Xvfb is an X server that can run on machines with no display hardware and no physical input devices. It emulates a dumb framebuffer using virtual memory.",
+   "description": "Xvfb is an X server that can run on machines with no display hardware and no physical input devices.\n It emulates a dumb framebuffer using virtual memory.",
    "url": "https://www.x.org/releases/X11R7.6/doc/man/man1/Xvfb.1.xhtml",
    "props": {}
   },
@@ -1327,7 +1327,7 @@
    "name": "zlib",
    "version": "1.2.13",
    "fullName": "zlib/1.2.13",
-   "description": "zlib is designed to be a free, general-purpose, legally unencumbered -- that is, not covered by any patents -- lossless data-compression library for use on virtually any computer hardware and operating system.",
+   "description": "zlib is designed to be a free, general-purpose, legally unencumbered -- that\n is, not covered by any patents -- lossless data-compression library for use\n on virtually any computer hardware and operating system.",
    "url": "https://www.zlib.net/",
    "props": {}
   },
@@ -1335,7 +1335,7 @@
    "name": "zlib",
    "version": "1.3.1",
    "fullName": "zlib/1.3.1",
-   "description": "zlib is designed to be a free, general-purpose, legally unencumbered -- that is, not covered by any patents -- lossless data-compression library for use on virtually any computer hardware and operating system.",
+   "description": "zlib is designed to be a free, general-purpose, legally unencumbered -- that\n is, not covered by any patents -- lossless data-compression library for use\n on virtually any computer hardware and operating system.",
    "url": "https://www.zlib.net/",
    "props": {}
   },
@@ -1343,7 +1343,7 @@
    "name": "zlib",
    "version": "1.3.1-GCCcore-13.3.0",
    "fullName": "zlib/1.3.1-GCCcore-13.3.0",
-   "description": "zlib is designed to be a free, general-purpose, legally unencumbered -- that is, not covered by any patents -- lossless data-compression library for use on virtually any computer hardware and operating system.",
+   "description": "zlib is designed to be a free, general-purpose, legally unencumbered -- that is,\n not covered by any patents -- lossless data-compression library for use on virtually any\n computer hardware and operating system.",
    "url": "https://www.zlib.net/",
    "props": {}
   },
@@ -1351,7 +1351,7 @@
    "name": "zstd",
    "version": "1.5.6-GCCcore-13.3.0",
    "fullName": "zstd/1.5.6-GCCcore-13.3.0",
-   "description": "Zstandard is a real-time compression algorithm, providing high compression ratios. It offers a very wide range of compression/speed trade-off, while being backed by a very fast decoder. It also offers a special mode for small data, called dictionary compression, and can create dictionaries from any sample set.",
+   "description": "Zstandard is a real-time compression algorithm, providing high compression ratios.\n It offers a very wide range of compression/speed trade-off, while being backed by a very fast decoder.\n It also offers a special mode for small data, called dictionary compression, and can create dictionaries\n from any sample set.",
    "url": "https://facebook.github.io/zstd",
    "props": {}
   }
