@@ -4,7 +4,7 @@
 # that are not part of EB?
 
 # Create a list of all EasyConfigs
-ec=/app/software/EasyBuild/4.5.2/easybuild/easyconfigs
+ec=/app/software/EasyBuild/5.4.2/easybuild/easyconfigs
 [[ -f ecList.txt ]] && rm ecList.txt
 for p in {a..z}; do
     ls -C1 $ec/$p >>ecList.txt
