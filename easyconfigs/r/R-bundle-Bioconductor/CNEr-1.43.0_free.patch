@@ -1,0 +1,50 @@
+fix compile error: too many arguments to function ‘free’
+Author John Dey Fred Hutch
+diff -ruN CNEr/src/ucsc/common.c CNEr.new/src/ucsc/common.c
+--- CNEr/src/ucsc/common.c	2024-10-23 17:43:14.000000000 -0700
++++ CNEr.new/src/ucsc/common.c	2025-06-27 14:56:17.954391000 -0700
+@@ -341,7 +341,7 @@
+     }
+ }
+ 
+-void slUniqify(void *pList, int (*compare )(const void *elem1,  const void *elem2), void (*free)())
++void slUniqify(void *pList, int (*compare )(const void *elem1,  const void *elem2), void (*free)(void *))
+ /* Return sorted list with duplicates removed.
+  * Compare should be same type of function as slSort's compare (taking
+  * pointers to pointers to elements.  Free should take a simple
+diff -ruN CNEr/src/ucsc/common.h CNEr.new/src/ucsc/common.h
+--- CNEr/src/ucsc/common.h	2024-10-23 17:43:14.000000000 -0700
++++ CNEr.new/src/ucsc/common.h	2025-06-27 14:55:47.635383000 -0700
+@@ -423,7 +423,7 @@
+  * The arguments to the compare function in real, non-void, life
+  * are pointers to pointers. */
+ 
+-void slUniqify(void *pList, CmpFunction *compare, void (*free)());
++void slUniqify(void *pList, CmpFunction *compare, void (*free)(void *));
+ /* Return sorted list with duplicates removed.
+  * Compare should be same type of function as slSort's compare (taking
+  * pointers to pointers to elements.  Free should take a simple
+diff -ruN CNEr/src/ucsc/hash.c CNEr.new/src/ucsc/hash.c
+--- CNEr/src/ucsc/hash.c	2024-10-23 17:43:14.000000000 -0700
++++ CNEr.new/src/ucsc/hash.c	2025-06-27 14:56:50.332674000 -0700
+@@ -611,7 +611,7 @@
+     }
+ }
+ 
+-void hashFreeWithVals(struct hash **pHash, void (freeFunc)())
++void hashFreeWithVals(struct hash **pHash, void (freeFunc)(void *))
+ /* Free up hash table and all values associated with it. freeFunc is a
+  * function to free an entry, should take a pointer to a pointer to an
+  * entry. */
+diff -ruN CNEr/src/ucsc/hash.h CNEr.new/src/ucsc/hash.h
+--- CNEr/src/ucsc/hash.h	2024-10-23 17:43:14.000000000 -0700
++++ CNEr.new/src/ucsc/hash.h	2025-06-27 14:57:23.328802000 -0700
+@@ -244,7 +244,7 @@
+ /* Free up hash table and all values associated with it.
+  * (Just calls freeMem on each hel->val) */
+ 
+-void hashFreeWithVals(struct hash **pHash, void (freeFunc)());
++void hashFreeWithVals(struct hash **pHash, void (freeFunc)(void *));
+ /* Free up hash table and all values associated with it. freeFunc is a
+  * function to free an entry, should take a pointer to a pointer to an
+  * entry. */
